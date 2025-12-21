@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Mordor_Rags</defName>
+		<label>Mordor Rags</label>
+		<description>A coarse garment fashioned from ragged cloth, dirtied by soot and grime of the desolate plains of Mordor. Worn by the humblest orcs in their ceaseless toil, it offers scant protection, serving more to mark its wearer as little more than a wretched servant beneath the gaze of the Dark Tower.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Mordor_Rags/Mordor_Rags</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcTailoring</researchPrerequisite>
+		</recipeMaker>
+		<costStuffCount>40</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToMake>1600</WorkToMake>
+			<Mass>0.25</Mass>
+			<StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.22</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.10</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Neck</li>
+				<li>Torso</li>
+				<li>Shoulders</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Mordor_Rags/Mordor_Rags</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<tags>
+				<li>MedievalBasic</li>
+			</tags>
+			<layers>
+				<li>OnSkin</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+
+	</ThingDef>
+	
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Mordor_FurArmor</defName>
+		<label>Mordor Fur Armor</label>
+		<description>A crude assembly of dark pelts roughly sewn together, worn primarily by scouts and trackers who prowl Mordor's wastes. Heavy fur provides modest defense from blade and weather alike, and plain iron pauldrons guard each shoulder without adornment, grimly practical yet utterly devoid of grace or beauty.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Mordor_FurArmor/Mordor_FurArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<recipeMaker>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>LOTR_OrcBasicArmor</researchPrerequisite>
+		</recipeMaker>
+		<costStuffCount>50</costStuffCount>
+		<stuffCategories>
+			<li>Leathery</li>
+		</stuffCategories>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToMake>8000</WorkToMake>
+			<Mass>1</Mass>
+			<StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.8</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0.2</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1.5</EquipDelay>
+		</statBases>
+		<apparel>
+			<bodyPartGroups>
+				<li>Neck</li>
+				<li>Torso</li>
+				<li>Shoulders</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Mordor_FurArmor/Mordor_FurArmor</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<tags>
+				<li>MedievalBasic</li>
+			</tags>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Worker</li>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+	</ThingDef>
+  
+	<ThingDef ParentName="LOTR_ArmorSmithableBase">
+		<defName>LOTR_Mordor_Chainmail</defName>
+		<label>Mordor Chainmail</label>
+		<description>Rings of black iron interwoven with malice and brute strength, forged in the furnaces beneath Barad-dûr. Though heavy, this mail offers robust protection to Mordor’s fierce warriors, who wear it proudly into battle beneath banners of shadow.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Mordor_Chainmail/Mordor_Chainmail</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<recipeMaker>
+			<skillRequirements>
+				<Crafting>6</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>LOTR_OrcMediumArmor</researchPrerequisite>
+		</recipeMaker>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>90</costStuffCount>
+		<statBases>
+			<WorkToMake>20000</WorkToMake>
+			<MaxHitPoints>200</MaxHitPoints>
+			<Mass>6</Mass>
+			<StuffEffectMultiplierArmor>0.5</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>10</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.4</MoveSpeed>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Torso</li>
+				<li>Neck</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Mordor_Chainmail/Mordor_Chainmail</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<tags>
+				<li>MedievalMilitaryDecent</li>
+				<li>MedievalMilitaryBasic</li>
+			</tags>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+	</ThingDef>
+  
+  <ThingDef ParentName="ArmorSmithableBase">
+		<defName>LOTR_Mordor_PlateArmor</defName>
+		<label>Mordor Plate Armor</label>
+		<description>Solid plates of blackened steel hammered into harsh angles and crude edges form this fearsome armor. Upon the breastplate, clearly etched, is the grim symbol of Sauron's ever-watchful Eye, a stark reminder of allegiance and authority. Simple yet robust iron pauldrons guard the shoulders, devoid of ornamentation yet effective in their brutal simplicity.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Mordor_PlateArmor/Mordor_PlateArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<recipeMaker>
+			<skillRequirements>
+				<Crafting>10</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>LOTR_OrcMediumArmor</researchPrerequisite>
+		</recipeMaker>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>150</costStuffCount>
+		<statBases>
+			<WorkToMake>25000</WorkToMake>
+			<MaxHitPoints>260</MaxHitPoints>
+			<Mass>15</Mass>
+			<StuffEffectMultiplierArmor>0.65</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.5</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>15</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.60</MoveSpeed>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Neck</li>
+				<li>Torso</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Mordor_PlateArmor/Mordor_PlateArmor</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<tags>
+				<li>MedievalMilitary</li>
+				<li>MedievalMilitaryAdvanced</li>
+				<li>MedievalPrestigeCombatGear</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+	</ThingDef>
+	
+	<ThingDef ParentName="ArmorSmithableBase">
+		<defName>LOTR_Mordor_MorgulArmor</defName>
+		<label>Mordor Morgul Armor</label>
+		<description>An armor of dark craftsmanship, forged in the haunted forges of Minas Morgul. The blackened metal is cold to the touch, its grim appearance stirring unease in the hearts of men and elves alike. Unmarked iron pauldrons shield each shoulder, their simplicity stark against the sinister design of the armor itself. Though bearing no glow or sigil, this mail speaks silently of shadow and doom.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Mordor_MorgulArmor/Mordor_MorgulArmor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<recipeMaker>
+			<skillRequirements>
+				<Crafting>12</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>LOTR_OrcAdvancedArmor</researchPrerequisite>
+		</recipeMaker>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>200</costStuffCount>
+		<statBases>
+			<WorkToMake>30000</WorkToMake>
+			<MaxHitPoints>300</MaxHitPoints>
+			<Mass>20</Mass>
+			<StuffEffectMultiplierArmor>0.73</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.5</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>20</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<MoveSpeed>-0.80</MoveSpeed>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Neck</li>
+				<li>Torso</li>
+				<li>Shoulders</li>
+				<li>Arms</li>
+			</bodyPartGroups>
+			<wornGraphicPath>Things/Apparel/Mordor_MorgulArmor/Mordor_MorgulArmor</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<layers>
+				<li>Middle</li>
+				<li>Shell</li>
+			</layers>
+			<tags>
+				<li>MedievalMilitary</li>
+				<li>MedievalMilitaryAdvanced</li>
+				<li>MedievalPrestigeCombatGear</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<comps>
+			<li Class="BM_ApparelSet.CompProperties_ApparelSet">
+				<apparelSetEffect>
+					<allApparels>
+						<li>LOTR_Mordor_MorgulHelm</li>
+					</allApparels>
+					<hediff>CombatCommandBuff</hediff>
+				</apparelSetEffect>
+			</li>
+		</comps>
+	</ThingDef>
+  
+</Defs>

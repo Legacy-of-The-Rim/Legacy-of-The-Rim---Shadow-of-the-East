@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+	<GeneDef>
+		<defName>LOTR_SnagaSize</defName>
+		<label>snaga orc height</label>
+		<description>Snaga are smaller and weaker than other orcs — thin-limbed, hunched, and bred for toil. Though shorter than Men, they still stand above halflings in height, scuttling in packs to swarm where strength alone would fail.</description>
+		<iconPath>UI/GeneIcons/LOTR_Gene_SnagaSize</iconPath>
+		<exclusionTags>
+			<li>Size</li>
+		</exclusionTags>
+		<statFactors>
+			<Mass>0.9</Mass>
+			<MeatAmount>0.9</MeatAmount>
+			<LeatherAmount>0.9</LeatherAmount>
+			<VEF_CosmeticBodySize_Multiplier>0.9</VEF_CosmeticBodySize_Multiplier>
+			<VEF_HeadSize_Cosmetic>0.9</VEF_HeadSize_Cosmetic>
+		</statFactors>
+		<displayOrderInCategory>0</displayOrderInCategory>
+		<biostatCpx>1</biostatCpx>
+		<biostatMet>0</biostatMet>		
+		<selectionWeight>0</selectionWeight>
+	</GeneDef>
+	
+</Defs>

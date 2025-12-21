@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef ParentName="LOTR_ArmorHelmetMakeableBase">
+    <defName>LOTR_Mordor_ScrapHelm</defName>
+    <label>Mordor Scrap Helm</label>
+    <description>A battered helm crudely fashioned from scraps of dark iron. Bearing numerous dents and scratches, it grants only minimal protection. Its wearers, mostly low-ranking orcs, consider themselves fortunate if it holds together through even a single skirmish.</description>
+    <recipeMaker>
+      <researchPrerequisite>LOTR_OrcBasicArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Headgear/Mordor_ScrapHelm/Mordor_ScrapHelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <statBases>
+      <WorkToMake>1800</WorkToMake>
+      <MaxHitPoints>70</MaxHitPoints>
+      <Mass>1</Mass>
+      <StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.4</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>0.8</EquipDelay>
+    </statBases>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>50</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Headgear/Mordor_ScrapHelm/Mordor_ScrapHelm</wornGraphicPath>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>MedievalBasic</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+  </ThingDef>
+
+	<ThingDef ParentName="LOTR_ArmorHelmetMakeableBase">
+    <defName>LOTR_Mordor_RaiderHelm</defName>
+    <label>Mordor Raider Helm</label>
+    <description>A patchwork of dark iron plates and hardened leather strips roughly stitched together. While worn and dented from frequent raids, it remains reliable enough to guard against stray blows. Often seen among Mordor’s scouts and marauders, it is a helm well-suited to ruthless pursuits beneath shadowed skies.</description>
+    <recipeMaker>
+      <researchPrerequisite>LOTR_OrcBasicArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Headgear/Mordor_RaiderHelm/Mordor_RaiderHelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <statBases>
+      <WorkToMake>3000</WorkToMake>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Mass>1</Mass>
+      <StuffEffectMultiplierArmor>0.35</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.5</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0.4</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1</EquipDelay>
+    </statBases>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>60</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Headgear/Mordor_RaiderHelm/Mordor_RaiderHelm</wornGraphicPath>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>MedievalBasic</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+  </ThingDef>
+
+	<ThingDef ParentName="LOTR_ArmorHelmetMakeableBase">
+    <defName>LOTR_Mordor_WarHelm</defName>
+    <label>Mordor War Helm</label>
+    <description>Forged of solid yet tarnished dark iron, this robust helm fully guards the brow and jaw. Its surface is scarred by blades and arrows, each blemish a grim testament to past battles. Worn by veteran orcs in the front lines, it signals experience earned through blood and toil.</description>
+    <recipeMaker>
+      <researchPrerequisite>LOTR_OrcMediumArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Headgear/Mordor_WarHelm/Mordor_WarHelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <statBases>
+      <WorkToMake>5000</WorkToMake>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>1.5</Mass>
+      <StuffEffectMultiplierArmor>0.4</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.1</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>1.5</EquipDelay>
+    </statBases>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>70</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Headgear/Mordor_WarHelm/Mordor_WarHelm</wornGraphicPath>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+        <li>MedievalBasic</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+  </ThingDef>
+  
+  <ThingDef ParentName="LOTR_ArmorHelmetMakeableBase">
+    <defName>LOTR_Mordor_Greathelm</defName>
+    <label>Mordor Greathelm</label>
+    <description>A fearsome helm forged from blackened iron, its jagged edges and harsh angles lending it a terrifying visage. Completely enclosing the head, it is marked by deep gouges and notches from countless fights. To meet the empty gaze of this helm upon the battlefield is to glimpse the relentless cruelty of Mordor itself.</description>
+    <recipeMaker>
+      <researchPrerequisite>LOTR_OrcMediumArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Headgear/Mordor_Greathelm/Mordor_Greathelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <statBases>
+      <WorkToMake>8000</WorkToMake>
+      <MaxHitPoints>120</MaxHitPoints>
+      <Mass>2</Mass>
+      <StuffEffectMultiplierArmor>0.45</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.1</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>2</EquipDelay>
+    </statBases>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>85</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Headgear/Mordor_Greathelm/Mordor_Greathelm</wornGraphicPath>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+			<li>MedievalMilitary</li>
+			<li>MedievalMilitaryAdvanced</li>
+			<li>MedievalPrestigeCombatGear</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+  </ThingDef>
+
+<ThingDef ParentName="LOTR_ArmorHelmetMakeableBase">
+    <defName>LOTR_Mordor_MorgulHelm</defName>
+    <label>Mordor Morgul Helm</label>
+    <description>Crafted in the foul forges of Minas Morgul, this helm fully encloses the wearer’s head in dark metal, sinister and foreboding. Its iron surface, worn and chipped, bears the unmistakable air of dread peculiar to Morgul craftsmanship. A helm such as this whispers silently of doom, striking terror into all who behold its darkened form.</description>
+    <recipeMaker>
+      <researchPrerequisite>LOTR_OrcAdvancedArmor</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>3</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Headgear/Mordor_MorgulHelm/Mordor_MorgulHelm</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <shaderType>CutoutComplex</shaderType>
+    </graphicData>
+    <statBases>
+      <WorkToMake>12000</WorkToMake>
+      <MaxHitPoints>150</MaxHitPoints>
+      <Mass>2</Mass>
+      <StuffEffectMultiplierArmor>0.5</StuffEffectMultiplierArmor>
+      <StuffEffectMultiplierInsulation_Cold>0.1</StuffEffectMultiplierInsulation_Cold>
+      <StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+      <EquipDelay>2</EquipDelay>
+    </statBases>
+    <stuffCategories>
+      <li>Metallic</li>
+    </stuffCategories>
+    <costStuffCount>85</costStuffCount>
+    <apparel>
+      <bodyPartGroups>
+        <li>FullHead</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Things/Headgear/Mordor_MorgulHelm/Mordor_MorgulHelm</wornGraphicPath>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <tags>
+			<li>MedievalMilitary</li>
+			<li>MedievalMilitaryAdvanced</li>
+			<li>MedievalPrestigeCombatGear</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+    </apparel>
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- To add a research tab, make a new ResearchTabDef here and then set the <tab> field of your research project to match it -->
+	<ResearchTabDef>
+		<defName>LOTR_MordorResearchTab</defName>
+		<label>Mordor</label>
+		<generalTitle>Mordor research projects</generalTitle>
+    	<generalDescription>Knowledge in Mordor is not sought — it is beaten into flesh and fire. Each project unlocks new tools of war, cruelty, and control, forged for the will of the Dark Lord.</generalDescription>
+	</ResearchTabDef>
+
+</Defs>

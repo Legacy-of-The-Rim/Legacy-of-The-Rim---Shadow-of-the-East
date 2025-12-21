@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- Add ear genes for orcs and goblins -->
+
+	<GeneDef ParentName="GeneEarsBase">
+		<defName>LOTR_EarsMordor</defName>
+		<label>mordor ears</label>
+		<description>Carriers of this gene will grow large, jagged ears characteristic of orcs, enhancing their ability to detect threats and commands in the chaos of battle. These ears reflect their rugged and warlike nature, built for survival in harsh environments.</description>
+		<iconPath>UI/GeneIcons/LOTR_Gene_EarsOrc</iconPath>
+		<displayCategory>Cosmetic</displayCategory>
+		<renderNodeProperties>
+			<li>
+				<nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+				<workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
+				<texPath>Things/Pawn/MordorOrc/Ears/LOTR_MordorEars</texPath>
+				<colorType>Skin</colorType>
+				<parentTagDef>Head</parentTagDef>
+				<useSkinShader>true</useSkinShader>
+				<useRottenColor>true</useRottenColor>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<drawData>
+					<defaultData>
+						<layer>70</layer>
+					</defaultData>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<symbolPack>
+			<prefixSymbols>
+				<li>
+					<symbol>orc</symbol>
+				</li>
+				<li>
+					<symbol>jagged</symbol>
+				</li>
+				<li>
+					<symbol>dark</symbol>
+				</li>
+			</prefixSymbols>
+			<suffixSymbols>
+				<li>
+					<symbol>ears</symbol>
+				</li>
+				<li>
+					<symbol>wastes</symbol>
+				</li>
+				<li>
+					<symbol>sharp</symbol>
+				</li>
+			</suffixSymbols>
+		</symbolPack>
+	</GeneDef>
+
+</Defs>

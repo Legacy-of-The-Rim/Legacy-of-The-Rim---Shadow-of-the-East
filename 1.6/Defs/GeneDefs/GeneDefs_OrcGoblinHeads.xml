@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- Add head types ; below are head genes -->
+
+	
+	<HeadTypeDef ParentName="AverageBase">
+		<defName>LOTR_MordorHead</defName>
+		<graphicPath>Things/Pawn/MordorOrc/Heads/LOTR_MordorHead</graphicPath>
+		<randomChosen>false</randomChosen>
+		<gender>None</gender>
+		<requiredGenes>
+			<li>LOTR_HeadMordor</li>
+		</requiredGenes>
+		<selectionWeight>1</selectionWeight>
+	</HeadTypeDef>
+
+	<!-- Declare head genes -->
+
+	
+	<GeneDef>
+		<defName>LOTR_HeadMordor</defName>
+		<label>Orc head</label>
+		<labelShortAdj>white</labelShortAdj>
+		<iconPath>UI/GeneIcons/LOTR_Gene_HeadMordor</iconPath>
+		<randomBrightnessFactor>0</randomBrightnessFactor>
+		<displayOrderInCategory>93</displayOrderInCategory>
+		<biostatCpx>1</biostatCpx>
+		<displayCategory>Cosmetic</displayCategory>
+		<biostatMet>0</biostatMet>
+		<forcedHeadTypes>
+			<li>LOTR_MordorHead</li>
+		</forcedHeadTypes>
+	</GeneDef>
+	
+	
+</Defs>

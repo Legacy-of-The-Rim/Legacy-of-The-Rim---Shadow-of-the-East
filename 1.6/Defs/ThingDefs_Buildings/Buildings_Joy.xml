@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef Name="BuildingBase_MiscTraining" Abstract="True">
+		<category>Building</category>
+		<thingClass>Building</thingClass>
+		<soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+		<selectable>true</selectable>
+		<drawerType>MapMeshAndRealTime</drawerType>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<repairEffect>Repair</repairEffect>
+		<leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
+		<filthLeaving>Filth_RubbleBuilding</filthLeaving>
+		<statBases>
+			<SellPriceFactor>0.70</SellPriceFactor>
+		</statBases>
+	</ThingDef>
+
+	<ThingDef ParentName="BuildingBase_MiscTraining" MayRequire="Haplo.Miscellaneous.Training" >
+		<defName>LOTR_OrcArcheryTarget</defName>
+		<thingClass>TrainingFacility.Building_ShootingRange</thingClass>
+		<label>orc archery target</label>
+		<description>A practice target built from the broken armor of fallen soldiers. Helms and breastplates of Gondor are nailed to wooden frames, letting orcs loose their arrows at the memory of the West.</description>
+		<graphicData>
+			<texPath>Things/Building/Misc/LOTR_OrcTrainingDummyShooting</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(2,2)</drawSize>
+			<shadowData>
+				<volume>(0.08, 0.2, 0.08)</volume>
+				<offset>(0, 0, -0.1)</offset>
+			</shadowData>
+			<damageData>
+				<rect>(0.3,0.3,0.4,0.4)</rect>
+			</damageData>
+		</graphicData>
+		<uiIconPath>Things/Building/Misc/LOTR_OrcTrainingDummyShooting_south</uiIconPath>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<altitudeLayer>Building</altitudeLayer>
+		<rotatable>true</rotatable>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<socialPropernessMatters>true</socialPropernessMatters>
+		<statBases>
+			<WorkToBuild>2500</WorkToBuild>
+			<MaxHitPoints>1000</MaxHitPoints>
+			<Flammability>1.0</Flammability>
+			<Beauty>-2</Beauty>
+			<Mass>35</Mass>
+			<JoyGainFactor>1.0</JoyGainFactor>
+		</statBases>
+		<building>
+			<joyKind>Gaming_Shooting</joyKind>
+			<watchBuildingStandDistanceRange>
+				<min>8</min>
+				<max>11</max>
+			</watchBuildingStandDistanceRange>
+			<watchBuildingStandRectWidth>3</watchBuildingStandRectWidth>
+		</building>
+		<size>(1,1)</size>
+		<uiIconScale>1.35</uiIconScale>
+		<costList>
+			<WoodLog>25</WoodLog>
+			<Steel>40</Steel>
+		</costList>
+		<costStuffCount>40</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<pathCost>120</pathCost>
+		<designationCategory>Joy</designationCategory>
+		<thingCategories>
+			<li>BuildingsJoy</li>
+		</thingCategories>
+		<researchPrerequisites>
+			<li>LOTR_OrcTrainingDummy</li>
+		</researchPrerequisites>
+		<placeWorkers>
+			<li>TrainingFacility.PlaceWorker_ShootingRange</li>
+		</placeWorkers>
+	</ThingDef>
+
+	<ThingDef ParentName="BuildingBase_MiscTraining" MayRequire="Haplo.Miscellaneous.Training" >
+		<defName>LOTR_OrcMeleeTarget</defName>
+		<thingClass>TrainingFacility.Building_MartialArtsTarget</thingClass>
+		<label>orc melee training dummy</label>
+		<description>A crude combat dummy dressed in blood-stained mail and gear torn from enemy corpses. Each strike against it is a lesson — and a mockery.</description>
+		<graphicData>
+			<texPath>Things/Building/Misc/LOTR_OrcTrainingDummyMelee</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(2,2)</drawSize>
+			<damageData>
+				<rect>(0.3,0.3,0.7,0.7)</rect>
+			</damageData>
+		</graphicData>
+		<uiIconPath>Things/Building/Misc/LOTR_OrcTrainingDummyMelee_south</uiIconPath>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<altitudeLayer>Building</altitudeLayer>
+		<rotatable>true</rotatable>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<socialPropernessMatters>true</socialPropernessMatters>
+		<statBases>
+			<WorkToBuild>4000</WorkToBuild>
+			<MaxHitPoints>1000</MaxHitPoints>
+			<Flammability>1.0</Flammability>
+			<Beauty>2</Beauty>
+			<Mass>35</Mass>
+			<JoyGainFactor>1.0</JoyGainFactor>
+		</statBases>
+		<building>
+			<joyKind>Gaming_MartialArts</joyKind>
+			<watchBuildingStandDistanceRange>
+				<min>1</min>
+				<max>1</max>
+			</watchBuildingStandDistanceRange>
+			<watchBuildingStandRectWidth>1</watchBuildingStandRectWidth>
+		</building>
+		<size>(1,1)</size>
+		<uiIconScale>1.35</uiIconScale>
+		<costList>
+			<WoodLog>25</WoodLog>
+			<Steel>40</Steel>
+		</costList>
+		<costStuffCount>40</costStuffCount>
+		<stuffCategories>
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<pathCost>120</pathCost>
+		<designationCategory>Joy</designationCategory>
+		<thingCategories>
+			<li>BuildingsJoy</li>
+		</thingCategories>
+		<researchPrerequisites>
+			<li>LOTR_OrcTrainingDummy</li>
+		</researchPrerequisites>
+		<placeWorkers>
+			<li>TrainingFacility.PlaceWorker_MartialArtsTarget</li>
+		</placeWorkers>
+	</ThingDef>
+
+</Defs>

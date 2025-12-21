@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<XenotypeDef>
+		<defName>LOTR_Mordor_Snaga_Xenotype</defName>
+		<label>(Mordor) Snaga Orc</label>
+		<description>Snaga Orcs are the lesser breed of Mordor — smaller, weaker, and born to serve. Driven by fear and cruelty, they swarm the battlefield in great numbers, obeying without question. Though lacking strength or skill, their loyalty is enforced by the lash, and their purpose is simple: to die in the name of the Dark Lord’s will.</description>
+		<iconPath>UI/XenotypeIcons/LOTR_Gene_HeadMordor</iconPath>
+		<combatPowerFactor>1</combatPowerFactor>
+		<inheritable>true</inheritable>
+		<genes>
+			<li>WoundHealing_Fast</li>
+			<li>PsychicAbility_Dull</li>
+			<li>UVSensitivity_Intense</li>
+			<li>Learning_Slow</li>
+			<li>AptitudePoor_Social</li>
+			<li>Aggression_Aggressive</li>
+			<li>MaxTemp_SmallIncrease</li>
+			<li>AptitudeStrong_Shooting</li>
+			<li>DarkVision</li>
+			<li>LOTR_SnagaSize</li>
+			<li>Hair_BaldOnly</li>
+			<li>Hair_ShortOnly</li>
+			<li>Beard_NoBeardOnly</li>
+			<li>LOTR_EarsMordor</li>
+			<li>LOTR_HeadMordor</li>
+			<li>Body_Standard</li>
+			<li>Body_Thin</li>
+			<li>Skin_SlateGray</li>
+			<li>Skin_Green</li>
+			<!-- <li>Pain_Reduced</li> -->
+		</genes>
+	</XenotypeDef>
+</Defs>

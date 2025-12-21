@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+	<!--========================= Walls =============================-->
+	<ThingDef ParentName="Wall" Name="LOTR_WallBase" Abstract="True">
+		<building>
+			<isStuffableAirtight>false</isStuffableAirtight>
+		</building>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_WallBase" Name="LOTR_MordorWallBase">
+		<defName>LOTR_MordorWalls</defName>
+		<label>mordor wall</label>
+		<description>An impassable high wall. Sturdy and capable of holding up a roof, but beware that due to its height it is weak to explosions.</description>
+		<graphicData>
+			<texPath>Things/Building/Linked/LOTR_MordorWalls</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<linkType>CornerFiller</linkType>
+		</graphicData>
+		<uiIconPath>Things/Building/Linked/LOTR_MordorWalls_MenuIcon</uiIconPath>
+		<uiIconPathsStuff Inherit="False"/>
+		<statBases>
+			<MaxHitPoints>1000</MaxHitPoints>
+			<WorkToBuild>800</WorkToBuild>
+			<Flammability>0</Flammability>
+			<MeditationFocusStrength>0.22</MeditationFocusStrength>
+		</statBases>
+		<stuffCategories Inherit="False">
+			<li>Stony</li>
+			<li>Metallic</li>
+			<li>Woody</li>
+		</stuffCategories>
+		<costStuffCount>15</costStuffCount>
+		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded><!-- Best affordance needed for stone -->
+		<staticSunShadowHeight>1.5</staticSunShadowHeight>
+		<building>
+			<isStuffableAirtight>true</isStuffableAirtight>
+			<blueprintGraphicData>
+				<texPath>Things/Building/Linked/LOTR_MordorWalls</texPath>
+			</blueprintGraphicData>
+			<relatedBuildCommands Inherit="False">
+			</relatedBuildCommands>
+		</building>
+		<damageMultipliers Inherit="False">
+			<li>
+				<damageDef>Bomb</damageDef>
+				<multiplier>4</multiplier>
+			</li>
+			<li>
+				<damageDef>Thump</damageDef>
+				<multiplier>2</multiplier>
+			</li>
+		</damageMultipliers>
+		<researchPrerequisites Inherit="False">
+			<li>LOTR_OrcFurniture</li>
+		</researchPrerequisites>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+		<designationHotKey Inherit="False"/>
+	</ThingDef>
+  
+
+</Defs>

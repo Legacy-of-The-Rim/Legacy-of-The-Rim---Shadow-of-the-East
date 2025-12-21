@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+
+	<ThingDef ParentName="LOTR_BaseShield">
+		<defName>LOTR_Shield_Mordor1a</defName>
+		<label>mordor crude shield</label>
+		<description>Forged in the choking forges of Mordor from scrap and slag. Heavy, dented, and sharp at the edges, it is not only a shield, but a weapon in brutal hands. Built to endure — or to crush.</description>
+		<graphicData>
+			<texPath>Things/Shields/LOTR_ShieldMordor1a</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.1</drawSize>
+		</graphicData>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>70</costStuffCount>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<Flammability>1</Flammability>
+			<StuffEffectMultiplierArmor>0.40</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Heat>0.1</StuffEffectMultiplierInsulation_Heat>
+			<WorkToMake>3000</WorkToMake>
+			<Mass>3</Mass>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcShields</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<comps>
+			<li Class="VEF.Apparels.CompProperties_Shield">
+				<shieldTags>
+					<li>MedievalDecent</li>
+					<li>LOTR_Shield_Mordor1a</li>
+				</shieldTags>
+				<useDeflectMetalEffect>true</useDeflectMetalEffect>
+				<coveredBodyPartGroups>
+					<li>Torso</li>
+					<li>Arms</li>
+					<li>Hands</li>
+				</coveredBodyPartGroups>
+				<offHandGraphicData>
+					<texPath>Things/Shields/LOTR_ShieldMordor1a</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<shaderType>CutoutComplex</shaderType>
+					<drawSize>1.5</drawSize>
+				</offHandGraphicData>
+				<offHandHoldOffset>
+					<northDefault>
+						<offset>(0, 0, 0.2)</offset>
+						<behind>true</behind>
+					</northDefault>
+					<east>
+						<offset>(-0.15, 0, 0.2)</offset>
+						<behind>true</behind>
+					</east>
+					<south>
+						<offset>(0.12, -0.047, 0.25)</offset>
+					</south>
+					<west>
+						<offset>(0.15, 0, 0.2)</offset>
+						<behind>false</behind>
+					</west>
+				</offHandHoldOffset>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_BaseShield">
+		<defName>LOTR_Shield_Mordor2a</defName>
+		<label>mordor hide shield</label>
+		<description>Strapped hides and splintered wood, beaten into the shape of a shield. Rough, weak, and barely held together — but better than nothing. Issued to the smallest and the least, where numbers matter more than survival.</description>
+		<graphicData>
+			<texPath>Things/Shields/LOTR_ShieldMordor2a</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.1</drawSize>
+		</graphicData>
+		<stuffCategories>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>40</costStuffCount>
+		<costList>
+			<WoodLog>40</WoodLog>
+		</costList>
+
+		<statBases>
+			<MaxHitPoints>80</MaxHitPoints>
+			<Flammability>1.5</Flammability>
+			<StuffEffectMultiplierArmor>0.30</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Heat>0.1</StuffEffectMultiplierInsulation_Heat>
+			<WorkToMake>2000</WorkToMake>
+			<Mass>2.5</Mass>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcShields</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>6</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<comps>
+			<li Class="VEF.Apparels.CompProperties_Shield">
+				<shieldTags>
+					<li>MedievalDecent</li>
+					<li>LOTR_Shield_Mordor2a</li>
+				</shieldTags>
+				<useDeflectMetalEffect>true</useDeflectMetalEffect>
+				<coveredBodyPartGroups>
+					<li>Torso</li>
+					<li>Arms</li>
+					<li>Hands</li>
+				</coveredBodyPartGroups>
+				<offHandGraphicData>
+					<texPath>Things/Shields/LOTR_ShieldMordor2a</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<shaderType>CutoutComplex</shaderType>
+					<drawSize>1.5</drawSize>
+				</offHandGraphicData>
+				<offHandHoldOffset>
+					<northDefault>
+						<offset>(0, 0, 0.2)</offset>
+						<behind>true</behind>
+					</northDefault>
+					<east>
+						<offset>(-0.15, 0, 0.2)</offset>
+						<behind>true</behind>
+					</east>
+					<south>
+						<offset>(0.12, -0.047, 0.25)</offset>
+					</south>
+					<west>
+						<offset>(0.15, 0, 0.2)</offset>
+						<behind>false</behind>
+					</west>
+				</offHandHoldOffset>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_BaseShield">
+		<defName>LOTR_Shield_Mordor3a</defName>
+		<label>defiled gondor shield</label>
+		<description>Once a shield of Gondor, now scarred and smeared with the mark of the Eye. Orcs carry these as trophies and mockery, the White Tree defaced, its honor broken beneath blackened hands. It offers decent protection — and greater insult.</description>
+		<graphicData>
+			<texPath>Things/Shields/LOTR_ShieldMordor3a</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.1</drawSize>
+		</graphicData>
+		<stuffCategories>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>40</costStuffCount>
+		<costList>
+			<WoodLog>40</WoodLog>
+		</costList>
+
+		<statBases>
+			<MaxHitPoints>130</MaxHitPoints>
+			<Flammability>1</Flammability>
+			<StuffEffectMultiplierArmor>0.45</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Heat>0.15</StuffEffectMultiplierInsulation_Heat>
+			<WorkToMake>4500</WorkToMake>
+			<Mass>3</Mass>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcShields</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<comps>
+			<li Class="VEF.Apparels.CompProperties_Shield">
+				<shieldTags>
+					<li>MedievalDecent</li>
+					<li>LOTR_Shield_Mordor3a</li>
+				</shieldTags>
+				<useDeflectMetalEffect>true</useDeflectMetalEffect>
+				<coveredBodyPartGroups>
+					<li>Torso</li>
+					<li>Arms</li>
+					<li>Hands</li>
+				</coveredBodyPartGroups>
+				<offHandGraphicData>
+					<texPath>Things/Shields/LOTR_ShieldMordor3a</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<shaderType>CutoutComplex</shaderType>
+					<drawSize>1.5</drawSize>
+				</offHandGraphicData>
+				<offHandHoldOffset>
+					<northDefault>
+						<offset>(0, 0, 0.2)</offset>
+						<behind>true</behind>
+					</northDefault>
+					<east>
+						<offset>(-0.15, 0, 0.2)</offset>
+						<behind>true</behind>
+					</east>
+					<south>
+						<offset>(0.12, -0.047, 0.25)</offset>
+					</south>
+					<west>
+						<offset>(0.15, 0, 0.2)</offset>
+						<behind>false</behind>
+					</west>
+				</offHandHoldOffset>
+			</li>
+		</comps>
+	</ThingDef>
+
+</Defs>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<GeneDef>
+		<defName>LOTR_MordorAppearance</defName>
+		<label>mordor appearance</label>
+		<description>Mordor Orcs have a dark and menacing appearance, with ashen skin, sharp teeth, and hunched postures. Their faces are often marred by cruelty and subservience, showcasing their servitude to the Dark Lord. They wear crude, spiked armor, and their eyes gleam with malicious intent.</description>
+		<iconPath>UI/GeneIcons/LOTR_Gene_HeadMordor</iconPath>
+		<displayCategory>Miscellaneous</displayCategory>
+		<displayOrderInCategory>256</displayOrderInCategory>
+		<biostatMet>1</biostatMet>
+	</GeneDef>
+	
+</Defs>

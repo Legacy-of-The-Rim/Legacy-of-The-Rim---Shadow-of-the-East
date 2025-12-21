@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+	<!-- ==================== Swords ==================== -->
+
+	<ThingDef ParentName="LOTR_Base_SharpSword_NormalSize">
+		<defName>LOTR_MeleeWeapon_Mordor_BroadGutterblade</defName>
+		<label>mordor broad gutterblade</label>
+		<description>Jagged, broad knife-like sword — crude but deadly</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Swords/LOTR_BroadGutterbladeMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<uiIconScale>1.2</uiIconScale>
+		<statBases>
+			<WorkToMake>11000</WorkToMake>
+			<Mass>1.25</Mass>
+		</statBases>
+		<costStuffCount>50</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<weaponTags>
+			<li>MedievalMeleeDecent</li>
+			<li>LOTRMordorInfantry</li>
+			<li>LOTR_MeleeWeapon_Mordor_BroadGutterblade</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>12</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.1</armorPenetration>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcBasicSwords</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_Base_SharpSword_NormalSize">
+		<defName>LOTR_MeleeWeapon_Mordor_Knife</defName>
+		<label>mordor knife</label>
+		<description>Short, thick blade with jagged edges — meant to tear, not cut</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Swords/LOTR_KnifeMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<uiIconScale>1.2</uiIconScale>
+		<statBases>
+			<WorkToMake>7000</WorkToMake>
+			<Mass>0.5</Mass>
+		</statBases>
+		<costStuffCount>30</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<weaponTags>
+			<li>MedievalMeleeDecent</li>
+			<li>LOTRMordorInfantry</li>
+			<li>LOTR_MeleeWeapon_Mordor_Knife</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>10</power>
+				<cooldownTime>1.3</cooldownTime>
+				<armorPenetration>0.1</armorPenetration>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcBasicSwords</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>3</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_Base_SharpSword_NormalSize">
+		<defName>LOTR_MeleeWeapon_Mordor_HookedGutterblade</defName>
+		<label>mordor hooked gutterblade</label>
+		<description>Curved like a butcher’s tool — not elegant, just effective</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Swords/LOTR_HookedGutterbladeMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<uiIconScale>1.2</uiIconScale>
+		<statBases>
+			<WorkToMake>12000</WorkToMake>
+			<Mass>1.25</Mass>
+		</statBases>
+		<costStuffCount>60</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<weaponTags>
+			<li>MedievalMeleeDecent</li>
+			<li>LOTRMordorInfantry</li>
+			<li>LOTR_MeleeWeapon_Mordor_HookedGutterblade</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.1</armorPenetration>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcAdvancedSwords</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_Base_SharpSword_NormalSize">
+		<defName>LOTR_MeleeWeapon_Mordor_WornGutterblade</defName>
+		<label>mordor worn gutterblade</label>
+		<description>Similar to broad, but with a rougher grip — ideal for mass troops</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Swords/LOTR_WornGutterbladeMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<uiIconScale>1.2</uiIconScale>
+		<statBases>
+			<WorkToMake>13000</WorkToMake>
+			<Mass>1.25</Mass>
+		</statBases>
+		<costStuffCount>70</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<weaponTags>
+			<li>MedievalMeleeDecent</li>
+			<li>LOTRMordorInfantry</li>
+			<li>LOTR_MeleeWeapon_Mordor_WornGutterblade</li>
+		</weaponTags>
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>2</cooldownTime>
+				<armorPenetration>0.1</armorPenetration>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcAdvancedSwords</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>5</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+	
+	
+	<!-- ==================== Spears ==================== -->
+
+<ThingDef ParentName="LOTR_Base_SharpSpear_NormalSize">
+		<defName>LOTR_MeleeWeapon_Mordor_BarbedSpear</defName>
+		<label>mordor barbed spear</label>
+		<description>Short, thick blade with jagged edges — meant to tear, not cut</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Polearms/LOTR_BarbedSpearMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(1.3,1.3)</drawSize>
+		</graphicData>
+		<uiIconScale>1.2</uiIconScale>
+
+		<statBases>
+			<WorkToMake>10000</WorkToMake>
+			<Mass>3</Mass>
+		</statBases>
+
+		<costStuffCount>20</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<WoodLog>50</WoodLog>
+		</costList>
+
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_BarbedSpear</li>
+			<li>MedievalMeleeAdvanced</li>
+		</weaponTags>
+
+		<tools>
+			<li>
+				<label>shaft</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>point</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.2</cooldownTime>
+				<armorPenetration>0.2</armorPenetration>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2.5</cooldownTime>
+				<armorPenetration>0.1</armorPenetration>
+			</li>
+		</tools>
+
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcBasicSpears</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+
+	<!-- ==================== Polearms ==================== -->
+
+<ThingDef ParentName="LOTR_Base_SharpSpear_Oversize">
+		<defName>LOTR_MeleeWeapon_Mordor_HookedBlade</defName>
+		<label>mordor hooked blade</label>
+		<description>A vicious sickle-like weapon — good for disarming or gutting</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Polearms/LOTR_HookbladeMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+
+		<statBases>
+			<WorkToMake>10000</WorkToMake>
+			<Mass>3</Mass>
+		</statBases>
+
+		<costStuffCount>20</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<WoodLog>50</WoodLog>
+		</costList>
+
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_HookedBlade</li>
+			<li>MedievalMeleeDecent</li>
+		</weaponTags>
+
+		<tools>
+			<li>
+				<label>shaft</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>point</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>14</power>
+				<cooldownTime>2.2</cooldownTime>
+				<armorPenetration>0.2</armorPenetration>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>19</power>
+				<cooldownTime>2.5</cooldownTime>
+				<armorPenetration>0.1</armorPenetration>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcBasicSpears</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+<ThingDef ParentName="LOTR_Base_SharpSpear_Oversize">
+		<defName>LOTR_MeleeWeapon_Mordor_Cleaver</defName>
+		<label>mordor cleaver</label>
+		<description>A polearm with a hooked head — looks like a scavenged farm tool</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Polearms/LOTR_CleaverMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+
+		<statBases>
+			<WorkToMake>14000</WorkToMake>
+			<Mass>3</Mass>
+		</statBases>
+
+		<costStuffCount>35</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<WoodLog>50</WoodLog>
+		</costList>
+
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_Cleaver</li>
+			<li>MedievalMeleeDecent</li>
+		</weaponTags>
+
+		<tools>
+			<li>
+				<label>shaft</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>21</power>
+				<cooldownTime>2.8</cooldownTime>
+				<armorPenetration>0.25</armorPenetration>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcAdvancedSpears</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_Base_SharpSpear_Oversize">
+		<defName>LOTR_MeleeWeapon_Mordor_Poleaxe</defName>
+		<label>mordor poleaxe</label>
+		<description>Sharper, heavier polearm head — balanced between axe and spear</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Polearms/LOTR_PoleaxeMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+
+		<statBases>
+			<WorkToMake>14000</WorkToMake>
+			<Mass>3</Mass>
+		</statBases>
+
+		<costStuffCount>35</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<WoodLog>50</WoodLog>
+		</costList>
+
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_Poleaxe</li>
+			<li>MedievalMeleeDecent</li>
+		</weaponTags>
+
+		<tools>
+			<li>
+				<label>shaft</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>point</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.2</cooldownTime>
+				<armorPenetration>0.20</armorPenetration>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>21</power>
+				<cooldownTime>2.5</cooldownTime>
+				<armorPenetration>0.1</armorPenetration>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcAdvancedSpears</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+
+
+	<!-- ==================== Maces and mauls ==================== -->
+
+	<ThingDef ParentName="LOTR_Base_Blunt_NormalSize">
+		<defName>LOTR_MeleeWeapon_Mordor_Maul</defName>
+		<label>mordor maul</label>
+		<description>Crude hammer — simple stone head, perfect for smashing</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Maces/LOTR_MaulMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+
+		<statBases>
+			<WorkToMake>18000</WorkToMake>
+			<Mass>3.5</Mass>
+		</statBases>
+
+		<costStuffCount>60</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<WoodLog>20</WoodLog>
+		</costList>
+
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_Maul</li>
+			<li>MedievalMeleeAdvanced</li>
+		</weaponTags>
+
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>head</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>18</power>
+				<cooldownTime>2.3</cooldownTime>
+				<armorPenetration>0.20</armorPenetration>
+			</li>
+		</tools>
+
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcMaces</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+	
+	<ThingDef ParentName="LOTR_Base_Blunt_Oversize">
+		<defName>LOTR_MeleeWeapon_Mordor_HeavyMace</defName>
+		<label>mordor heavy mace</label>
+		<description>Spiked, brutal head – used for crushing through armor</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Maces/LOTR_HeavyMaceMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<uiIconScale>1.2</uiIconScale>
+		<!-- <equippedAngleOffset>-65</equippedAngleOffset> -->
+
+		<statBases>
+			<WorkToMake>25000</WorkToMake>
+			<Mass>5</Mass>
+		</statBases>
+
+		<costStuffCount>90</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<WoodLog>20</WoodLog>
+		</costList>
+
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_HeavyMace</li>
+			<li>MedievalMeleeDecent</li>
+		</weaponTags>
+
+		<tools>
+			<li>
+				<label>shaft</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>head</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>25</power>
+				<cooldownTime>2.9</cooldownTime>
+				<armorPenetration>0.30</armorPenetration>
+			</li>
+		</tools>
+
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcMaces</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>9</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+	<!-- ==================== Axes ==================== -->
+
+	<ThingDef ParentName="LOTR_Base_SharpAxe_NormalSize">
+		<defName>LOTR_MeleeWeapon_Mordor_CurvedHatchet</defName>
+		<label>mordor curved hatched</label>
+		<description>A small, nasty chopping weapon — easy to carry, easy to bleed with</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Axes/LOTR_CurvedHatchetMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+
+		<statBases>
+			<WorkToMake>12000</WorkToMake>
+			<Mass>1.5</Mass>
+		</statBases>
+
+		<costStuffCount>60</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<WoodLog>20</WoodLog>
+		</costList>
+
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_CurvedHatchet</li>
+			<li>MedievalMeleeAdvanced</li>
+		</weaponTags>
+
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>15</power>
+				<cooldownTime>2.1</cooldownTime>
+				<armorPenetration>0.15</armorPenetration>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcBasicAxes</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>4</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_Base_SharpAxe_NormalSize">
+		<defName>LOTR_MeleeWeapon_Mordor_HeavyHatchet</defName>
+		<label>mordor heavy hatchet</label>
+		<description>Wider, heavier variant — looks repurposed from tools or butcher's gear</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Axes/LOTR_HeavyHatchetMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+
+		<statBases>
+			<WorkToMake>13000</WorkToMake>
+			<Mass>1.5</Mass>
+		</statBases>
+
+		<costStuffCount>70</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<WoodLog>20</WoodLog>
+		</costList>
+
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_HeavyHatchet</li>
+			<li>MedievalMeleeAdvanced</li>
+		</weaponTags>
+
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>17</power>
+				<cooldownTime>2.1</cooldownTime>
+				<armorPenetration>0.15</armorPenetration>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcBasicAxes</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>5</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_Base_SharpAxe_Oversize">
+		<defName>LOTR_MeleeWeapon_Mordor_Battleaxe</defName>
+		<label>mordor battleaxe</label>
+		<description>Two-handed, heavy-blade axe — cleaver of both wood and bone</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Axes/LOTR_BattleaxeMordor</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+
+		<statBases>
+			<WorkToMake>19000</WorkToMake>
+			<Mass>3</Mass>
+		</statBases>
+
+		<costStuffCount>90</costStuffCount>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costList>
+			<WoodLog>50</WoodLog>
+		</costList>
+
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_Battleaxe</li>
+			<li>MedievalMeleeAdvanced</li>
+		</weaponTags>
+
+		<tools>
+			<li>
+				<label>handle</label>
+				<capacities>
+					<li>Poke</li>
+				</capacities>
+				<power>9</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>edge</label>
+				<labelUsedInLogging>false</labelUsedInLogging>
+				<capacities>
+					<li>Cut</li>
+				</capacities>
+				<power>24</power>
+				<cooldownTime>3.2</cooldownTime>
+				<armorPenetration>0.3</armorPenetration>
+			</li>
+		</tools>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcAdvancedAxes</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+
+</Defs>

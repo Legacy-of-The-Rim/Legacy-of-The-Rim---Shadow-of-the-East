@@ -1,0 +1,351 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+	<ResearchProjectDef>
+		<defName>LOTR_MordorResearchfoundations</defName>
+		<label>Black Speech</label>
+		<description>Begin the crude work of knowledge — bone-scratched plans, broken tools, and brutal logic. Unlocks the research bench of the orc-folk.</description>
+		<baseCost>30</baseCost>
+		<tab>LOTR_MordorResearchTab</tab>
+		<techLevel>Medieval</techLevel>
+		<researchViewX>0</researchViewX>
+		<researchViewY>4</researchViewY>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->black speech</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef Name="LOTR_MordorResearch" Abstract="True">
+		<techLevel>Medieval</techLevel>
+		<tab>LOTR_MordorResearchTab</tab>
+		<requiredResearchBuilding>LOTR_OrcResearchBench</requiredResearchBuilding>
+	</ResearchProjectDef>
+	
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcFurniture</defName>
+		<label>Rough Woodwork</label>
+		<description>Learn to hack wood into usable shapes. Crude tables, beds, and tools — enough to keep the rabble housed and the overseers fed.</description>
+		<baseCost>300</baseCost>
+		<researchViewX>0</researchViewX>
+		<researchViewY>3</researchViewY>
+		<prerequisites>
+			<li>LOTR_MordorResearchfoundations</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->rough woodwork</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcStonecutting</defName>
+		<label>Stonecutting</label>
+		<description>Break stone. Stack stone. Make it stand. It doesn’t need to be pretty — only harder than flesh.</description>
+		<baseCost>350</baseCost>
+		<researchViewX>1</researchViewX>
+		<researchViewY>2</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcFurniture</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->stone cutting</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcTailoring</defName>
+		<label>Rough Stitching</label>
+		<description>Gut, skin, bind. Stitch what’s needed with what’s left. Rags, harnesses, and scraps fit for the filth that wears them.</description>
+		<baseCost>700</baseCost>
+		<researchViewX>1</researchViewX>
+		<researchViewY>5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcFurniture</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->rough stitching</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcSmithing</defName>
+		<label>Black Ironwork</label>
+		<description>Unlock the forges. Smelt stolen ore and hammer out blades, nails, and chains. Fire and pain shape the metal best.</description>
+		<baseCost>800</baseCost>
+		<researchViewX>1</researchViewX>
+		<researchViewY>3</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcFurniture</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->black ironwork</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcImprovedFurniture</defName>
+		<label>Improved woodwork</label>
+		<description>Stronger frames, tighter bindings. Build sturdier things from the trees that still burn.</description>
+		<baseCost>600</baseCost>
+		<researchViewX>2</researchViewX>
+		<researchViewY>1</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcStonecutting</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->improved woodwork</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcBows</defName>
+		<label>Crude Bows</label>
+		<description>Learn how to make simple, yet effective bows.</description>
+		<baseCost>300</baseCost>
+		<researchViewX>2</researchViewX>
+		<researchViewY>2</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcSmithing</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->bows</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcWarBows</defName>
+		<label>War Bows</label>
+		<description>Learn the shaping of strong yew and ash into bows fit for battle, swift and deadly at long range.</description>
+		<baseCost>600</baseCost>
+		<researchViewX>3</researchViewX>
+		<researchViewY>2</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcBows</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->war bows</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcBasicSwords</defName>
+		<label>Crude Blades</label>
+		<description>Make short, ugly swords — notched and dull, but enough to kill. Orcs need no finery to draw blood.</description>
+		<baseCost>400</baseCost>
+		<researchViewX>2</researchViewX>
+		<researchViewY>3</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcSmithing</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->crude blades</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcAdvancedSwords</defName>
+		<label>Forged Warblades</label>
+		<description>Stronger steel, cleaner edges. Blades that last more than one fight, for those who survive more than one.</description>
+		<baseCost>700</baseCost>
+		<researchViewX>3</researchViewX>
+		<researchViewY>3</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcBasicSwords</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->forged warblades</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcBasicAxes</defName>
+		<label>Crude Axes</label>
+		<description>Iron heads on broken wood. Good for cleaving bone or tree — and there’s always more of both.</description>
+		<baseCost>400</baseCost>
+		<researchViewX>2</researchViewX>
+		<researchViewY>3.5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcSmithing</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->crude axes</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcAdvancedAxes</defName>
+		<label>Heavy War Axes</label>
+		<description>Larger, sharper, deadlier. Weapons for the strong, or the desperate. Heads split easier than wood.</description>
+		<baseCost>700</baseCost>
+		<researchViewX>3</researchViewX>
+		<researchViewY>3.5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcSmithing</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->heavy war axes</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcMaces</defName>
+		<label>Crude Maces</label>
+		<description>Learn to craft blunt weapons from stone, iron, and broken metal. These maces are heavy, brutal, and imprecise — perfect for smashing bone and armor when sharp blades fail.</description>
+		<baseCost>1000</baseCost>
+		<researchViewX>4</researchViewX>
+		<researchViewY>3.5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcAdvancedAxes</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->crude maces</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcBasicSpears</defName>
+		<label>Crude Spears</label>
+		<description>Long sticks with sharp ends — good to throw, better to stab. Even a weak hand can strike from behind.</description>
+		<baseCost>400</baseCost>
+		<researchViewX>2</researchViewX>
+		<researchViewY>2.5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcSmithing</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->crude spears</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcAdvancedSpears</defName>
+		<label>Forged War Spears</label>
+		<description>Balanced, barbed, and deadly. Spears for warbands, with weight behind every thrust.</description>
+		<baseCost>700</baseCost>
+		<researchViewX>3</researchViewX>
+		<researchViewY>2.5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcBasicSpears</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->forged war spears</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcBasicArmor</defName>
+		<label>Scrap Armor</label>
+		<description>Straps of leather, bits of bone, hammered tin — enough to keep the first cut from killing. Sometimes.</description>
+		<baseCost>1000</baseCost>
+		<researchViewX>2</researchViewX>
+		<researchViewY>5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcSmithing</li>
+			<li>LOTR_OrcTailoring</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->scrap armor</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcMediumArmor</defName>
+		<label>Reinforced Armor</label>
+		<description>Better fitting. More plates. Still ugly — but thicker than skin, and that’s what counts.</description>
+		<baseCost>1800</baseCost>
+		<researchViewX>3</researchViewX>
+		<researchViewY>5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcBasicArmor</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->reinforced armor</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcAdvancedArmor</defName>
+		<label>Blackened War Armor</label>
+		<description>Dark steel, chained joints, brutal plates. Worn by the strong, feared by the weak. Forged for war, not survival.</description>
+		<baseCost>2400</baseCost>
+		<researchViewX>4</researchViewX>
+		<researchViewY>5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcMediumArmor</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->blackened war armor</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcShields</defName>
+		<label>Shields</label>
+		<description>Boards and iron scraps bound with sinew. Enough to stop a few arrows — or crush a skull in return.</description>
+		<baseCost>700</baseCost>
+		<researchViewX>2</researchViewX>
+		<researchViewY>4.5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcSmithing</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->shields</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+	<ResearchProjectDef ParentName="LOTR_MordorResearch">
+		<defName>LOTR_OrcTrainingDummy</defName>
+		<label>Mock Targets</label>
+		<description>Training dummies built from the scavenged armor of slain enemies — their helms, mail, and cloaks nailed to wooden frames.</description>
+		<baseCost>700</baseCost>
+		<researchViewX>1</researchViewX>
+		<researchViewY>4.5</researchViewY>
+		<prerequisites>
+			<li>LOTR_OrcSmithing</li>
+		</prerequisites>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->shields</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+</Defs>
