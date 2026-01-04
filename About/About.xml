@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>LOTR - Shadow of the East</name>
+	<name>Legacy of The Rim - Shadow of the East</name>
 	<author>Galahad</author>
 	<url></url>
 	<description>
@@ -24,7 +24,7 @@
 		<li>brrainz.harmony</li>
 		<li>UnlimitedHugs.HugsLib</li>
 		<li>OskarPotocki.VanillaFactionsExpanded.Core</li>
-		<li>LOTR.Framework</li>
+		<li>LOTR.Core</li>
 	</loadAfter>
 
 	<modDependencies>
@@ -41,8 +41,9 @@
 			<downloadUrl>https://github.com/Vanilla-Expanded/VanillaExpandedFramework</downloadUrl>
 		</li>
 		<li>
-			<packageId>LOTR.Framework</packageId>
-			<displayName>LOTR - Framework</displayName>
+			<packageId>LOTR.Core</packageId>
+			<displayName>Legacy of The Rim - Core</displayName>
+			<downloadUrl>https://github.com/GalahadXIII/Legacy-of-The-Rim---Core</downloadUrl>
 		</li>
 	</modDependencies>
 
