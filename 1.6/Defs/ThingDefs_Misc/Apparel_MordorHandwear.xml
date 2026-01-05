@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Handwear_MordorBracersLight</defName>
+		<label>mordor light bracers</label>
+		<description>Thin plates of dark iron bound to rough leather, meant to guard the forearms without slowing the hand. Made for swift blows and endless toil.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Handwear/LOTR_Handwear_MordorBracersLight</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<tradeability>Sellable</tradeability>
+		<generateCommonality>0.1</generateCommonality>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>5</costStuffCount>
+		<costList>
+			<Leather_Light>10</Leather_Light>
+		</costList>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<WorkToMake>800</WorkToMake>
+			<Mass>0.25</Mass>
+			<StuffEffectMultiplierArmor>0.14</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.30</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>1</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ShootingAccuracyPawn>2</ShootingAccuracyPawn>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Hands</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>LOTR_Handwear_MordorBracersLight</li>
+				<li>MedievalBasic</li>
+				<li>MedievalAdvanced</li>
+				<li>MedievalMilitaryBasic</li>
+				<li>MedievalMilitaryDecent</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcBasicArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>3</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Handwear_MordorBracersMedium</defName>
+		<label>mordor medium bracers</label>
+		<description>Iron-bound bracers worn by seasoned orcs, scarred by labor and battle alike. They shield the arm while leaving the hand free to strike.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Handwear/LOTR_Handwear_MordorBracersMedium</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+		</graphicData>
+		<tradeability>Sellable</tradeability>
+		<generateCommonality>0.1</generateCommonality>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>10</costStuffCount>
+		<costList>
+			<Leather_Light>10</Leather_Light>
+		</costList>
+		<statBases>
+			<MaxHitPoints>105</MaxHitPoints>
+			<WorkToMake>3500</WorkToMake>
+			<Mass>0.8</Mass>
+			<StuffEffectMultiplierArmor>0.338</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>2.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<WorkSpeedGlobal>-0.05</WorkSpeedGlobal>
+			<ShootingAccuracyPawn>-2</ShootingAccuracyPawn>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Hands</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>LOTR_Handwear_MordorBracersMedium</li>
+				<li>MedievalMilitaryBasic</li>
+				<li>MedievalMilitaryDecent</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcMediumArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+	<ThingDef ParentName="LOTR_ApparelMakeableBase">
+		<defName>LOTR_Handwear_MordorBracersHeavy</defName>
+		<label>mordor heavy bracers</label>
+		<description>Thick, riveted iron plates forged for war without mercy. Heavy upon the arm, they turn aside blows and mark their wearer as one bred for the front lines.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Handwear/LOTR_Handwear_MordorBracersHeavy</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<tradeability>Sellable</tradeability>
+		<generateCommonality>0.1</generateCommonality>
+		<stuffCategories>
+			<li>Metallic</li>
+		</stuffCategories>
+		<costStuffCount>15</costStuffCount>
+		<costList>
+			<Leather_Light>10</Leather_Light>
+		</costList>
+		<statBases>
+			<MaxHitPoints>120</MaxHitPoints>
+			<WorkToMake>5000</WorkToMake>
+			<Mass>1.2</Mass>
+			<StuffEffectMultiplierArmor>0.40</StuffEffectMultiplierArmor>
+			<StuffEffectMultiplierInsulation_Cold>0.15</StuffEffectMultiplierInsulation_Cold>
+			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>
+			<EquipDelay>2.5</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<WorkSpeedGlobal>-0.1</WorkSpeedGlobal>
+			<ShootingAccuracyPawn>-4</ShootingAccuracyPawn>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups>
+				<li>Hands</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<tags>
+				<li>LOTR_Handwear_MordorBracersHeavy</li>
+				<li>MedievalMilitaryAdvanced</li>
+				<li>MedievalPrestigeCombatGear</li>
+			</tags>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcAdvancedArmor</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>7</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
+	</ThingDef>
+
+</Defs>

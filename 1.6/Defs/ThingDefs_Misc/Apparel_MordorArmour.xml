@@ -261,16 +261,6 @@
 				<li>Soldier</li>
 			</defaultOutfitTags>
 		</apparel>
-		<comps>
-			<li Class="BM_ApparelSet.CompProperties_ApparelSet">
-				<apparelSetEffect>
-					<allApparels>
-						<li>LOTR_Mordor_MorgulHelm</li>
-					</allApparels>
-					<hediff>CombatCommandBuff</hediff>
-				</apparelSetEffect>
-			</li>
-		</comps>
 	</ThingDef>
   
 </Defs>
