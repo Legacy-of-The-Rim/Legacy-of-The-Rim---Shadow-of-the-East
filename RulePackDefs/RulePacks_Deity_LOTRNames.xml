@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <RulePackDef>
+    <defName>LOTR_NamerDeity_Mordor</defName>
+    <include>
+      <li>LOTR_GodContent_Mordor</li>
+    </include>
+    <rulePack>
+      <rulesStrings>
+        <li>r_deityName->[name]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <RulePackDef>
+    <defName>LOTR_GodContent_Mordor</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>name->[full]</li>
+        <li>full->The Dark Lord</li>
+        <li>full->The Eye</li>
+        <li>full->The Shadow</li>
+        <li>full->The Master of Mordor</li>
+        <li>full->The Lord of the Ring</li>
+        <li>full->Morgoth</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+</Defs>

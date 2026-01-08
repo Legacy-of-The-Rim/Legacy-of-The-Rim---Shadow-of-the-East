@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Root -->
+
+  <RulePackDef>
+    <defName>LOTR_NamerRitualFestival_Mordor</defName>
+    <rulePack>
+      <rulesStrings>
+        <li>r_ritualName->[festivalName]</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <!-- Re-used content -->
+
+  <RulePackDef>
+    <defName>LOTR_NamerFestivalMordor</defName>
+    <rulePack>
+      <rulesStrings>
+
+        <RulePackDef>
+          <defName>LOTR_NamerFestivalMordor</defName>
+          <rulePack>
+            <rulesStrings>
+
+              <li>festivalName(p=4)->[festival] of the Eye</li>
+              <li>festivalName(p=4)->[festival] of the Dark Lord</li>
+              <li>festivalName(p=4)->[festival] of the Black Will</li>
+              <li>festivalName(p=4)->[festival] of Dominion</li>
+              <li>festivalName(p=4)->[festival] of the Shadow</li>
+
+              <li>festivalName->[memeAdjective] [festival]</li>
+              <li>festivalName->[festival] of [memeConcept]</li>
+              <li>festivalName->[festival] of [chosenTheme]</li>
+              <li>festivalName->[chosenAdjective] [festival]</li>
+
+              <li>festivalName(p=4)->[keyDeity]'s [festival]</li>
+              <li>festivalName->[festival] of [keyDeity]</li>
+              <li>festivalName->[festival] of [chosenIdeoName]</li>
+
+              <li>festival->mustering</li>
+              <li>festival->domination</li>
+              <li>festival->submission</li>
+              <li>festival->blood-gathering</li>
+              <li>festival->terror-rite</li>
+              <li>festival->war-assembly</li>
+
+            </rulesStrings>
+          </rulePack>
+        </RulePackDef>
+
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+  <!-- Culture-specific -->
+
+  <RulePackDef>
+    <defName>LOTR_NamerFestivalMordor</defName>
+    <include>
+      <li>LOTR_NamerFestivalMordor</li>
+    </include>
+  </RulePackDef>
+
+</Defs>

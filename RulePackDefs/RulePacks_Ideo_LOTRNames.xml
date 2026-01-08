@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <RulePackDef>
+    <defName>LOTR_NamerIdeo_Mordor</defName>
+    <rulePack>
+      <rulesStrings>
+
+        <!-- From key deity / dark power -->
+        <li>r_ideoName->Will of the Dark Lord</li>
+        <li>r_ideoName->Dominion of the Eye</li>
+        <li>r_ideoName->The Black Will</li>
+        <li>r_ideoName->The Shadow Unbound</li>
+        <li>r_ideoName->Rule of Iron</li>
+        <li>r_ideoName->The Masters Command</li>
+
+        <li>r_ideoAdjective->[keyDeity] bound</li>
+        <li>r_ideoAdjective->[keyDeity] driven</li>
+
+        <!-- From symbol pack -->
+        <li>r_ideoAdjective(priority=1)->[packAdjective]</li>
+
+        <li>r_memberName->[keyDeity] thrall</li>
+        <li>r_memberName->[keyDeity] bound</li>
+        <li>r_memberName->[packMember]</li>
+
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+</Defs>

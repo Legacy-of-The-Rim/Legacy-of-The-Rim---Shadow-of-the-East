@@ -1,0 +1,622 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Defs>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_PitBornDrudge</defName>
+    <title>pit-born drudge</title>
+    <titleShort>drudge</titleShort>
+    <description>[PAWN_nameDef] was cast up from the breeding-pits of Gorgoroth and set to toil before [PAWN_pronoun] could even stand straight. Hunger and the lash taught [PAWN_objective] the only law Mordor keeps.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Construction>2</Construction>
+      <Crafting>2</Crafting>
+      <Melee>1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Constructing</li>
+      <li>Crafting</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_BlackForgeThrall</defName>
+    <title>black forge thrall</title>
+    <titleShort>smith</titleShort>
+    <description>[PAWN_nameDef] was chained to the furnaces where iron is made hateful. In smoke and sparks [PAWN_pronoun] learned to shape crude mail and jagged blades for the wars of the Dark Lord.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Crafting>2</Crafting>
+      <Construction>2</Construction>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Crafting</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_SiegeCarpenter</defName>
+    <title>siege carpenter</title>
+    <titleShort>builder</titleShort>
+    <description>[PAWN_nameDef] built rams, ladders, and war-towers for the hosts of Mordor. Wood and rope were precious; lives were not. [PAWN_pronoun] learned to raise engines swiftly, under arrows and curses.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Construction>3</Construction>
+      <Crafting>2</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Constructing</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_UdunGateGuard</defName>
+    <title>Udun gate-guard</title>
+    <titleShort>guard</titleShort>
+    <description>[PAWN_nameDef] held the iron ways of Udûn, where orders are shouted and mercy is laughed at. [PAWN_pronoun] learned to strike first, and to obey without question.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Melee>3</Melee>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_MorgulScout</defName>
+    <title>Morgul scout</title>
+    <titleShort>scout</titleShort>
+    <description>[PAWN_nameDef] ranged the stony passes and dead valleys beneath Minas Morgul, listening for footsteps that did not belong. [PAWN_pronoun] learned the patience of the hunt, and the cruelty of ambush.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Shooting>3</Shooting>
+      <Plants>2</Plants>
+      <Melee>1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_OrcBannerBearer</defName>
+    <title>black banner bearer</title>
+    <titleShort>bearer</titleShort>
+    <description>[PAWN_nameDef] carried the Black Banner where the Eye is drawn, and the whip kept close. The sight of it hardened the cruel and broke the weak, and [PAWN_pronoun] learned to relish both.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Melee>3</Melee>
+      <Shooting>1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Social</li>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_WhipOverseer</defName>
+    <title>whip overseer</title>
+    <titleShort>overseer</titleShort>
+    <description>[PAWN_nameDef] was set above other thralls with a lash and a scowl. [PAWN_pronoun] learned that fear feeds work better than bread, and that the loudest voice is often obeyed first.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Melee>2</Melee>
+      <Intellectual>1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_PitQuartermaster</defName>
+    <title>pit quartermaster</title>
+    <titleShort>quartermaster</titleShort>
+    <description>[PAWN_nameDef] counted blades, chains, and rations in the pits of Mordor, where theft is common and punishment swift. [PAWN_pronoun] learned to keep order with tally and threat alike.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>3</Intellectual>
+      <Social>2</Social>
+      <Crafting>1</Crafting>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_SlaveBrandingClerk</defName>
+    <title>branding clerk</title>
+    <titleShort>clerk</titleShort>
+    <description>[PAWN_nameDef] kept crude marks and bitter records of captives taken, sold, or broken. Ink and iron served the same end in Mordor: ownership.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>3</Intellectual>
+      <Social>1</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_MorgulApothecary</defName>
+    <title>Morgul apothecary</title>
+    <titleShort>apothecary</titleShort>
+    <description>[PAWN_nameDef] learned foul herb-lore in the shadow of Morgul, brewing draughts that dulled pain or stirred rage. Healing in Mordor meant returning the wounded to the line, not sparing them suffering.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>3</Medicine>
+      <Plants>2</Plants>
+      <Intellectual>1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Caring</li>
+      <li>PlantWork</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_CarrionSurgeon</defName>
+    <title>carrion surgeon</title>
+    <titleShort>surgeon</titleShort>
+    <description>[PAWN_nameDef] stitched torn flesh by torchlight, using bone-needles and rough hands. [PAWN_pronoun] learned to work fast, for the wounded screamed and the overseers did not wait.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>3</Medicine>
+      <Melee>1</Melee>
+      <Intellectual>1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Caring</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_WargKennelHand</defName>
+    <title>warg kennel-hand</title>
+    <titleShort>handler</titleShort>
+    <description>[PAWN_nameDef] fed and cleaned the pens where wargs snapped at the bars. [PAWN_pronoun] learned the language of growls and scars, and kept [PAWN_possessive] fingers by being quicker than hunger.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Animals>3</Animals>
+      <Melee>2</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Animals</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_BeastmasterOfGorgoroth</defName>
+    <title>beastmaster of Gorgoroth</title>
+    <titleShort>beastmaster</titleShort>
+    <description>[PAWN_nameDef] broke beasts for war with iron hooks and harsher will. Under the Eye, [PAWN_pronoun] learned that even the fiercest creature yields when pain is constant and escape is gone.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Animals>4</Animals>
+      <Social>1</Social>
+      <Melee>1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Animals</li>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_AshGardenTender</defName>
+    <title>ash-garden tender</title>
+    <titleShort>tender</titleShort>
+    <description>[PAWN_nameDef] coaxed bitter greens from poisoned ground, watering them with foul patience. In Mordor even food is won like conquest, and the soil gives nothing freely.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Plants>3</Plants>
+      <Intellectual>1</Intellectual>
+      <Melee>1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>PlantWork</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_SlaveCropReaper</defName>
+    <title>slave crop-reaper</title>
+    <titleShort>reaper</titleShort>
+    <description>[PAWN_nameDef] reaped what others were forced to sow, under watchtowers and whips. [PAWN_pronoun] learned to work with head low and eyes sharp, lest a moment’s rest become a beating.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Plants>3</Plants>
+      <Melee>2</Melee>
+      <Construction>1</Construction>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>PlantWork</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_IronFletcher</defName>
+    <title>iron fletcher</title>
+    <titleShort>fletcher</titleShort>
+    <description>[PAWN_nameDef] made arrows for the hosts of Mordor, each head hammered crude but sharp, each shaft bound with spite. [PAWN_pronoun] learned that a single bolt can be worth a dozen speeches.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Crafting>3</Crafting>
+      <Shooting>2</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Crafting</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_ArmorPatchworker</defName>
+    <title>armor patchworker</title>
+    <titleShort>armorer</titleShort>
+    <description>[PAWN_nameDef] repaired dented plates and torn mail taken from the dead. In Mordor nothing fine is made; everything is mended until it fails, and then claimed by another.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Crafting>3</Crafting>
+      <Construction>2</Construction>
+      <Melee>1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Crafting</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_ChainRiveter</defName>
+    <title>chain riveter</title>
+    <titleShort>riveter</titleShort>
+    <description>[PAWN_nameDef] spent long nights hammering rings and rivets while the forges roared. [PAWN_pronoun] learned the dull rhythm of industry that feeds war without end.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Crafting>3</Crafting>
+      <Intellectual>1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Crafting</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_StoneWallBreaker</defName>
+    <title>stone wall-breaker</title>
+    <titleShort>breaker</titleShort>
+    <description>[PAWN_nameDef] hauled rock and raised black walls under driving rain of ash. [PAWN_pronoun] learned to build fast and thick, for a wall is worth more to Mordor than the hands that set it.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Construction>2</Construction>
+      <Melee>2</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Constructing</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_ScaffoldRunner</defName>
+    <title>scaffold runner</title>
+    <titleShort>runner</titleShort>
+    <description>[PAWN_nameDef] ran beams and rope across half-built towers while overseers shouted below. One slip meant death; surviving taught [PAWN_objective] speed, balance, and stubborn luck.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Construction>3</Construction>
+      <Shooting>1</Shooting>
+      <Melee>1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Constructing</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_BlackChanter</defName>
+    <title>black chanter</title>
+    <titleShort>chanter</titleShort>
+    <description>[PAWN_nameDef] led harsh war-chants in the mustering yards, stirring rage and drowning doubt. Words were not for comfort; they were another whip, cracked over the mind.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Melee>1</Melee>
+      <Intellectual>1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_MessengerOfUdun</defName>
+    <title>messenger of Udun</title>
+    <titleShort>messenger</titleShort>
+    <description>[PAWN_nameDef] carried orders between watchtowers and war-bands, learning the value of speed and silence. A lost message in Mordor is repaid in broken teeth.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>2</Social>
+      <Shooting>2</Shooting>
+      <Intellectual>1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Social</li>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_DarkScribe</defName>
+    <title>dark scribe</title>
+    <titleShort>scribe</titleShort>
+    <description>[PAWN_nameDef] learned letters not for learning’s sake, but to keep tallies of arms, slaves, and punishments. [PAWN_pronoun] wrote what others feared to speak aloud.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Intellectual>3</Intellectual>
+      <Social>2</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <workDisables>
+      <li>ManualDumb</li>
+      <li>ManualSkilled</li>
+    </workDisables>
+    <requiredWorkTags>
+      <li>Intellectual</li>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_PainInterpreter</defName>
+    <title>pain interpreter</title>
+    <titleShort>interpreter</titleShort>
+    <description>[PAWN_nameDef] learned to read lies in trembling voices and truth in screams. [PAWN_pronoun] served the captains by turning fear into answers.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>2</Social>
+      <Intellectual>3</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Social</li>
+      <li>Intellectual</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_CampButcher</defName>
+    <title>camp butcher</title>
+    <titleShort>butcher</titleShort>
+    <description>[PAWN_nameDef] worked with cleaver and hook in the reeking yards where meat is measured by need, not by taste. [PAWN_pronoun] learned to waste nothing, and to ask no questions.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Crafting>2</Crafting>
+      <Medicine>2</Medicine>
+      <Melee>1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Crafting</li>
+      <li>Caring</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_StandardBearerOfTheEye</defName>
+    <title>standard-bearer of the Eye</title>
+    <titleShort>standard-bearer</titleShort>
+    <description>[PAWN_nameDef] bore the mark of the Eye through smoke and slaughter. Where it was raised, quarrels ceased and courage failed—among enemies, and sometimes among orcs as well.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Melee>2</Melee>
+      <Shooting>1</Shooting>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Social</li>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_BattleChirurgeon</defName>
+    <title>battle chirurgeon</title>
+    <titleShort>chirurgeon</titleShort>
+    <description>[PAWN_nameDef] followed war-bands with rough bandage and rougher temper, setting bones and sealing wounds so the line would not thin. [PAWN_pronoun] learned that speed is kinder than skill in Mordor.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Medicine>3</Medicine>
+      <Social>1</Social>
+      <Intellectual>1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Caring</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_FellCarver</defName>
+    <title>fell carver</title>
+    <titleShort>carver</titleShort>
+    <description>[PAWN_nameDef] carved crude idols, hooks, and war-tokens from bone and black wood. It was not beauty [PAWN_pronoun] sought, but menace—something to make others look away.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Artistic>3</Artistic>
+      <Crafting>2</Crafting>
+      <Melee>1</Melee>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Artistic</li>
+      <li>Crafting</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_MorgulIconPainter</defName>
+    <title>Morgul icon-painter</title>
+    <titleShort>painter</titleShort>
+    <description>[PAWN_nameDef] painted the Eye and the signs of dread upon shields, doors, and walls. [PAWN_pronoun] learned what colors are prized in Mordor: black, red, and the pale hue of fear.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Artistic>6</Artistic>
+      <Social>1</Social>
+      <Intellectual>1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Artistic</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_UrukLineCaptain</defName>
+    <title>Uruk line-captain</title>
+    <titleShort>captain</titleShort>
+    <description>[PAWN_nameDef] drove [PAWN_possessive] band forward with barked orders and heavier blows. In the press of war [PAWN_pronoun] learned to keep the line by fear, and to hate all weakness—first in others, then in [PAWN_self].</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Melee>5</Melee>
+      <Shooting>2</Shooting>
+      <Social>3</Social>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Violent</li>
+      <li>Social</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_AshPlainRaider</defName>
+    <title>ash-plain raider</title>
+    <titleShort>raider</titleShort>
+    <description>[PAWN_nameDef] learned war in short, brutal raids—burning stores, taking captives, and vanishing before pursuit. [PAWN_pronoun] trusted iron, speed, and the terror that follows smoke.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Melee>3</Melee>
+      <Plants>1</Plants>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>LOTR_Mordor_ShadowCourier</defName>
+    <title>shadow courier</title>
+    <titleShort>courier</titleShort>
+    <description>[PAWN_nameDef] carried sealed orders through bad lands and worse company. [PAWN_pronoun] learned to listen little, speak less, and run when steel began to sing.</description>
+    <slot>Adulthood</slot>
+    <skillGains>
+      <Social>3</Social>
+      <Shooting>3</Shooting>
+      <Intellectual>1</Intellectual>
+    </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
+    <requiredWorkTags>
+      <li>Social</li>
+      <li>Violent</li>
+    </requiredWorkTags>
+  </BackstoryDef>
+
+</Defs>

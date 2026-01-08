@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<RulePackDef>
+		<defName>LOTR_Namer_GondorSettlements</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>r_name->Barad-dur</li>
+				<li>r_name->Gorgoroth</li>
+				<li>r_name->Udun</li>
+				<li>r_name->Morannon</li>
+				<li>r_name->Cirith Gorgor</li>
+				<li>r_name->Durthang</li>
+				<li>r_name->Isenmouthe</li>
+				<li>r_name->Carach Angren</li>
+				<li>r_name->Narchost</li>
+				<li>r_name->Carchost</li>
+				<li>r_name->Minas Morgul</li>
+				<li>r_name->Ithil Morgul</li>
+				<li>r_name->Valley of Morgul</li>
+				<li>r_name->Ephel Duath</li>
+				<li>r_name->Ered Lithui</li>
+				<li>r_name->Lithlad</li>
+				<li>r_name->Orodruin</li>
+				<li>r_name->Seregost</li>
+				<li>r_name->Thangorodrim</li>
+				<li>r_name->Ash Mountains</li>
+				<li>r_name->The Black Gate</li>
+				<li>r_name->The Dark Plain</li>
+				<li>r_name->The Burning Vale</li>
+				<li>r_name->The Iron Pits</li>
+				<li>r_name->The Black Forges</li>
+				<li>r_name->The Ashen Hold</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<RulePackDef>
+	  <defName>LOTR_NamerPersonLOTROrcUtility</defName>
+	  <rulePack>
+		<rulesFiles>
+		  <li>LOTR_OrcFirst_Male->Names/LOTR_OrcFirst_Male</li>
+		  <li>LOTR_OrcFirst_Female->Names/LOTR_OrcFirst_Female</li>	  
+		  <li>LOTR_OrcLast->Names/LOTR_OrcLast</li>
+		</rulesFiles>
+	  </rulePack>
+	</RulePackDef>
+
+	<RulePackDef>
+		<defName>LOTR_NamerPersonHuman</defName>
+		<include>
+		  <li>LOTR_NamerPersonLOTROrcUtility</li>
+		  <li>EmpireNameUtility</li>
+		</include>
+		<rulePack>
+		  <rulesStrings>
+			<li>r_name(p=30)->[LOTR_OrcFirst_Male] [LOTR_OrcLast]</li>
+		  </rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+	<RulePackDef>
+		<defName>LOTR_NamerPersonOrcFemale</defName>
+		<include>
+		  <li>LOTR_NamerPersonLOTROrcUtility</li>
+		  <li>EmpireNameUtility</li>
+		</include>
+		<rulePack>
+		  <rulesStrings>
+			<li>r_name(p=30)->[LOTR_OrcFirst_Female] [LOTR_OrcLast]</li>
+		  </rulesStrings>
+		</rulePack>
+	</RulePackDef>
+  
+	<RulePackDef>
+    <defName>LOTR_LeaderTitleMaker_Mordor</defName>
+		<rulePack>
+		  <rulesStrings>
+			<li>cultureLeaderTitle->[cultureLeaderNoun]</li>
+			<li>r_leaderTitle(p=1)->[cultureLeaderNoun]</li>
+
+			<li>cultureLeaderNoun->dark lord</li>
+		  </rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+</Defs>

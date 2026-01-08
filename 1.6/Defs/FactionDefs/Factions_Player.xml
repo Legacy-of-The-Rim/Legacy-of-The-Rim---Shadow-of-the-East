@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<FactionDef ParentName="PlayerFactionBase">
+		<defName>LOTR_PlayerMordorFaction</defName>
+		<label>Dark land</label>
+		<description>Spread pain and shadow across Middle-Earth</description>
+		<isPlayer>true</isPlayer>
+		<pawnSingular>mordorian</pawnSingular>
+		<pawnsPlural>mordorians</pawnsPlural>
+		<basicMemberKind>LOTR_MordorColonist</basicMemberKind>
+		<techLevel>Medieval</techLevel>
+		<backstoryFilters>
+			<li>
+				<categories>
+					<li>MordorLow</li>
+				</categories>
+			</li>
+		</backstoryFilters>
+		<factionIconPath>MapIcons/MordorCastle</factionIconPath>
+		<settlementTexturePath>WorldObjects/MedievalSettlement</settlementTexturePath>
+		<playerInitialSettlementNameMaker>NamerInitialSettlementColony</playerInitialSettlementNameMaker>
+		<factionNameMaker>NamerFactionTribal</factionNameMaker>
+		<settlementNameMaker>LOTR_Namer_MordorSettlements</settlementNameMaker>
+		<allowedCultures><li>LOTR_Mordorian</li></allowedCultures>
+		<forageabilityFactor>1.4</forageabilityFactor>
+		<startingResearchTags>
+			<li>TribalStart</li>
+		</startingResearchTags>
+		<startingTechprintsResearchTags>
+			<li>TribalStart</li>
+			<li>TribalStartTechprints</li>
+		</startingTechprintsResearchTags>
+		<apparelStuffFilter>
+			<thingDefs>
+				<li MayRequire="DankPyon.Medieval.Overhaul">DankPyon_IronIngot</li>
+				<li>Steel</li>
+				<li MayRequire="DankPyon.Medieval.Overhaul">DankPyon_Linen</li>
+				<li>Leather_Plain</li>
+				<li>WoodLog</li>
+			</thingDefs>
+		</apparelStuffFilter>
+		<recipePrerequisiteTags>
+			<li>Tribal</li>
+		</recipePrerequisiteTags>
+	</FactionDef>
+
+</Defs>

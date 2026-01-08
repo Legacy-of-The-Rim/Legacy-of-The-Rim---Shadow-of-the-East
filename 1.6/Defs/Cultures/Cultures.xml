@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<CultureDef>
+		<defName>LOTR_Mordorian</defName>
+		<label>Mordorian</label>
+		<description>Forged in shadow and sustained by fear, this culture values obedience above all else. Strength is taken, not given, and purpose is imposed by those who rule. Mercy is weakness, and endurance is demanded until the will breaks or hardens into iron.</description>
+		<pawnNameMaker>LOTR_NamerPersonOrc</pawnNameMaker>
+		<pawnNameMakerFemale>LOTR_NamerPersonOrcFemale</pawnNameMakerFemale>
+		<ideoNameMaker MayRequire="Ludeon.RimWorld.Ideology">LOTR_NamerIdeo_Mordor</ideoNameMaker>
+		<deityNameMaker MayRequire="Ludeon.RimWorld.Ideology">LOTR_NamerDeity_Mordor</deityNameMaker>
+		<deityTypeMaker MayRequire="Ludeon.RimWorld.Ideology">DeityTypeMakerRustican</deityTypeMaker>
+		<festivalNameMaker MayRequire="Ludeon.RimWorld.Ideology">LOTR_NamerFestivalMordorian</festivalNameMaker>
+		<leaderTitleMaker MayRequire="Ludeon.RimWorld.Ideology">LOTR_LeaderTitleMaker_Mordor</leaderTitleMaker>
+		<allowedPlaceTags>
+			<li>OriginTribal</li>
+		</allowedPlaceTags>
+		<iconPath>MapIcons/MordorCastle</iconPath>
+		<iconColor>(240, 240, 240)</iconColor>
+		<thingStyleCategories>
+			<li MayRequire="Ludeon.RimWorld.Ideology">
+				<category>Rustic</category>
+				<priority>2</priority>
+			</li>
+		</thingStyleCategories>
+		<styleItemTags>
+			<li>
+				<tag>Rural</tag>
+				<baseWeight>1</baseWeight>
+				<weightFactor>1</weightFactor>
+			</li>
+			<li>
+				<tag>NoBeard</tag>
+				<baseWeight>10</baseWeight>
+				<weightFactor>1</weightFactor>
+			</li>
+		</styleItemTags>
+	</CultureDef>
+
+</Defs>
