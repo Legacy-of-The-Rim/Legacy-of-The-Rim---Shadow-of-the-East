@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<!-- Mordor player faction starts with Iron instead of Steel equipment-->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/FactionDef[defName="LOTR_PlayerMordorFaction"]/apparelStuffFilter/thingDefs/li[text()="Steel"]</xpath>
+		<value>
+			<li>DankPyon_IronIngot</li>
+		</value>
+	</Operation>
+
+	<!-- Starting scenario patch from steel to iron-->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ScenarioDef[defName="LOTR_MordorForwardCamp"]/scenario/parts/li/stuff[text()="Steel"]</xpath>
+		<value>
+			<li>DankPyon_IronIngot</li>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ScenarioDef[defName="LOTR_MordorForwardCamp"]/scenario/parts/li/thingDef[text()="Steel"]</xpath>
+		<value>
+			<li>DankPyon_IronIngot</li>
+		</value>
+	</Operation>
+
+	<!-- Furniture now require iron instead of steel -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[
+			defName="LOTR_OrcTable1x2c" 
+			or defName="LOTR_OrcTable2x2c" 
+			or defName="LOTR_OrcTable2x3c"
+			or defName="LOTR_OrcTable2x4c"
+			or defName="LOTR_OrcRoughBed"
+			or defName="LOTR_OrcRoughBedDouble"
+			or defName="LOTR_OrcRoughFurBed"
+			or defName="LOTR_OrcRoughFurBedDouble"
+			or defName="LOTR_OrcBrazier"
+			or defName="LOTR_OrcChest1x1c"
+			or defName="LOTR_OrcChest1x2c"
+			or defName="LOTR_OrcArcheryTarget"
+			or defName="LOTR_OrcMeleeTarget"
+			or defName="LOTR_OrcToolRack"
+			or defName="LOTR_OrcQuenchingBucket"
+			or defName="LOTR_OrcBellows"
+			or defName="LOTR_OrcToolTable"
+			or defName="LOTR_OrcWorkbench"]/costList/Steel</xpath>
+		<value>
+			<li>DankPyon_IronIngot</li>
+		</value>
+	</Operation>
+
+	<!-- Orc trader offers iron instead of steel-->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/TraderKindDef[defName="LOTR_Base_Orc_Standard"]/stockGenerators/li/thingDef[text()="Steel"]</xpath>
+		<value>
+			<li>DankPyon_IronIngot</li>
+		</value>
+	</Operation>
+
+</Patch>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+	<!-- Mordor player faction starts with Iron instead of Steel equipment-->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/TraderKindDef[defName="LOTR_Base_Orc_Standard"]/stockGenerators</xpath>
+		<value>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>DankPyon_TornNote_Hideout</thingDef>
+				<countRange>3~4</countRange>
+			</li>
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>DankPyon_ComponentBasic</thingDef>
+				<countRange>800~3000</countRange>
+			</li>
+		</value>
+	</Operation>
+
+	
+
+</Patch>

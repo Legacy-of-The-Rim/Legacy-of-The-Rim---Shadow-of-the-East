@@ -33,7 +33,6 @@
 		</startingTechprintsResearchTags>
 		<apparelStuffFilter>
 			<thingDefs>
-				<li MayRequire="DankPyon.Medieval.Overhaul">DankPyon_IronIngot</li>
 				<li>Steel</li>
 				<li MayRequire="DankPyon.Medieval.Overhaul">DankPyon_Linen</li>
 				<li>Leather_Plain</li>

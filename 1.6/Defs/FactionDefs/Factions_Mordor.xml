@@ -124,16 +124,17 @@
 			</points>
 		</raidCommonalityFromPointsCurve>
 		<caravanTraderKinds>
-			<li>LOTR_Caravan_Mordor_Farmer</li>
-			<li>LOTR_Caravan_Mordor_ArtPatron</li>
-			<li>LOTR_Caravan_Mordor_Armourer</li>
-			<li>LOTR_Caravan_Mordor_Weaponsmith</li>
+			<li>LOTR_Caravan_Orc_Farmer</li>
+			<li>LOTR_Caravan_Orc_ArtPatron</li>
+			<li>LOTR_Caravan_Orc_Armourer</li>
+			<li>LOTR_Caravan_Orc_Weaponsmith</li>
+			<li>LOTR_Caravan_Orc_SlaveTrader</li>
 		</caravanTraderKinds>
 		<visitorTraderKinds>
-			<li>LOTR_Visitor_Mordor_Standard</li>
+			<li>LOTR_Visitor_Orc_Standard</li>
 		</visitorTraderKinds>
 		<baseTraderKinds> <!--Colony trader-->
-			<li>LOTR_Base_Mordor_Standard</li>
+			<li>LOTR_Base_Orc_Standard</li>
 		</baseTraderKinds>
 		<allowedArrivalTemperatureRange>-40~45</allowedArrivalTemperatureRange>
 		<maxPawnCostPerTotalPointsCurve>

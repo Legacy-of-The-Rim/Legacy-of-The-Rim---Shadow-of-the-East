@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>LOTR_MordorForwardCamp</defName>
+		<label>Outpost of the Dark Lord</label>
+		<description>From the furnaces of Mordor you have been driven forth, not to conquer outright, but to prepare the way. You are six orcs, hardened by fear and iron, sent to raise a forward camp in enemy lands. From this black nest shall raids be launched, settlements burned, and captives taken in the name of the Dark Lord. Fail, and you will be forgotten. Succeed, and the shadow will spread.</description>
+
+		<scenario>
+			<summary>Six orcs are sent to raise a forward camp for Mordor — a nest of war, fear, and raids.</summary>
+
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>LOTR_PlayerMordorFaction</factionDef>
+			</playerFaction>
+
+			<parts>
+
+				<!-- Config pages -->
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+					<def>ConfigPage_ConfigureStartingPawns</def>
+					<pawnCount>6</pawnCount>
+					<pawnChoiceCount>8</pawnChoiceCount>
+				</li>
+
+				<!-- Player starting arrival method -->
+				<li Class="VEF.Planet.ScenPart_ArriveAtEdge">
+					<def>VFEC_PlayerPawnsArriveMethodEdge</def>
+					<location>(48, 0, 0)</location>
+				</li>
+
+				<!-- Starting supplies -->
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Pemmican</thingDef>
+					<count>250</count>
+				</li>
+
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineHerbal</thingDef>
+					<count>10</count>
+				</li>
+
+				<!-- Starting weapons -->
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>LOTR_MeleeWeapon_Mordor_Sword</thingDef>
+					<stuff>Steel</stuff>
+					<count>3</count>
+				</li>
+
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>LOTR_MeleeWeapon_Mordor_Spear</thingDef>
+					<stuff>Steel</stuff>
+					<count>2</count>
+				</li>
+
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>LOTR_RangedWeapon_Mordor_Bow</thingDef>
+					<count>1</count>
+				</li>
+
+				<!-- Starting animals (optional war beasts / pack animals) -->
+				<li Class="ScenPart_StartingAnimal">
+					<def>StartingAnimal</def>
+					<count>1</count>
+					<bondToRandomPlayerPawnChance>0.0</bondToRandomPlayerPawnChance>
+				</li>
+
+				<!-- Scatter resources near start -->
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>Steel</thingDef>
+					<count>250</count>
+				</li>
+
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>WoodLog</thingDef>
+					<count>150</count>
+				</li>
+
+				<!-- Scatter resources anywhere -->
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>WoodLog</thingDef>
+					<count>300</count>
+				</li>
+
+			</parts>
+		</scenario>
+	</ScenarioDef>
+
+</Defs>
