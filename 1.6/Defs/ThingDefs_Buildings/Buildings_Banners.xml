@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<ThingDef ParentName="FurnitureWithQualityBase">
+		<defName>LOTR_MordorBanner</defName>
+		<label>mordor banner</label>
+		<description>A dark banner fixed to the earth, fluttering with the wind of the Black Land. Its presence spreads fear and proclaims the dominion of the Dark Lord.</description>
+		<designationCategory>LOTR_SimpleFurniture</designationCategory>
+
+		<graphicData>
+			<texPath>Things/Building/Furniture/LOTR_MordorBanner</texPath>
+		</graphicData>
+		<passability>PassThroughOnly</passability>
+		<fillPercent>0.25</fillPercent>
+		<pathCost>0</pathCost>
+		<statBases>
+            <MaxHitPoints>110</MaxHitPoints>
+            <WorkToBuild>6000</WorkToBuild>
+            <Mass>10</Mass>
+            <Flammability>1.0</Flammability>
+            <Beauty>10</Beauty>
+		</statBases>
+
+		<stuffCategories>
+		<li>Metallic</li>
+		<li>Woody</li>
+		<li>Stony</li>
+		</stuffCategories>
+		<costStuffCount>30</costStuffCount>
+		<costList>
+		    <Cloth>45</Cloth>
+		</costList>
+		<researchPrerequisites>
+			<li>LOTR_OrcFurniture</li>
+		</researchPrerequisites>
+
+		<holdsRoof>false</holdsRoof>
+		<canOverlapZones>false</canOverlapZones>
+		<fertility>0</fertility>
+
+		<graphicData>
+            <drawSize>(3,3)</drawSize>
+            <drawOffset>(0,0,0.4)</drawOffset>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+            <shadowData>
+                <volume>(0.3, 0.5, 0.3)</volume>
+                <offset>(0,0,-0.23)</offset>
+            </shadowData>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+		</graphicData>
+		<uiIconScale>0.5</uiIconScale>
+        <rotatable>true</rotatable>
+        <altitudeLayer>BuildingOnTop</altitudeLayer>
+	</ThingDef>
+
+
+
+
+</Defs>

@@ -285,6 +285,67 @@
 	<!-- ==================== Polearms ==================== -->
 
 <ThingDef ParentName="LOTR_Base_SharpSpear_Oversize">
+		<defName>LOTR_MeleeWeapon_Mordor_Standard</defName>
+		<label>mordor standard</label>
+		<description>A tattered black standard bearing the Eye of Sauron, shrouded in dread. Wielded by Mordor’s soldiers, it can be used to strike down foes and fill the hearts of men with terror.</description>
+		<graphicData>
+			<texPath>Things/WeaponMelee/Polearms/LOTR_Mordor_Standard</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+
+		<statBases>
+			<WorkToMake>15000</WorkToMake>
+			<Mass>2.75</Mass>
+		</statBases>
+
+		<costStuffCount>55</costStuffCount>
+		<stuffCategories>
+			<li>Woody</li>
+		</stuffCategories>
+		<costList>
+			<Steel>10</Steel>
+			<Cloth>50</Cloth>
+		</costList>
+
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_Standard</li>
+			<li>MedievalMeleeDecent</li>
+		</weaponTags>
+
+		<tools>
+			<li>
+				<label>shaft</label>
+				<capacities>
+					<li>Blunt</li>
+					<li>Poke</li>
+				</capacities>
+				<power>13</power>
+				<cooldownTime>2</cooldownTime>
+			</li>
+			<li>
+				<label>Point</label>
+				<!--labelUsedInLogging>false</labelUsedInLogging-->
+				<capacities>
+					<li>Stab</li>
+				</capacities>
+				<power>23.45</power>
+				<cooldownTime>3</cooldownTime>
+				<armorPenetration>0.25</armorPenetration>
+				<!--meleeReachRange>3</meleeReachRange-->
+			</li>
+		</tools>
+
+		<recipeMaker>
+			<researchPrerequisite>LOTR_OrcBasicSpears</researchPrerequisite>
+			<skillRequirements>
+				<Crafting>3</Crafting>
+			</skillRequirements>
+		</recipeMaker>
+	</ThingDef>
+
+<ThingDef ParentName="LOTR_Base_SharpSpear_Oversize">
 		<defName>LOTR_MeleeWeapon_Mordor_HookedBlade</defName>
 		<label>mordor hooked blade</label>
 		<description>A vicious sickle-like weapon — good for disarming or gutting</description>
