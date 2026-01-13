@@ -36,6 +36,8 @@
 			<wornGraphicPath>Things/Apparel/Mordor_Rags/Mordor_Rags</wornGraphicPath>
 			<useWornGraphicMask>true</useWornGraphicMask>
 			<tags>
+				<li>LOTR_Mordor_Rags</li>
+				<li>LOTR_Mordor_Armor_Light</li>
 				<li>MedievalBasic</li>
 			</tags>
 			<layers>
@@ -86,6 +88,8 @@
 			<wornGraphicPath>Things/Apparel/Mordor_FurArmor/Mordor_FurArmor</wornGraphicPath>
 			<useWornGraphicMask>true</useWornGraphicMask>
 			<tags>
+				<li>LOTR_Mordor_FurArmor</li>
+				<li>LOTR_Mordor_Armor_Light</li>
 				<li>MedievalBasic</li>
 			</tags>
 			<layers>
@@ -140,6 +144,9 @@
 			<wornGraphicPath>Things/Apparel/Mordor_Chainmail/Mordor_Chainmail</wornGraphicPath>
 			<useWornGraphicMask>true</useWornGraphicMask>
 			<tags>
+				<li>LOTR_Mordor_Chainmail</li>
+				<li>LOTR_Mordor_Armor_Light</li>
+				<li>LOTR_Mordor_Armor_Medium</li>
 				<li>MedievalMilitaryDecent</li>
 				<li>MedievalMilitaryBasic</li>
 			</tags>
@@ -198,6 +205,9 @@
 				<li>Shell</li>
 			</layers>
 			<tags>
+				<li>LOTR_Mordor_PlateArmor</li>
+				<li>LOTR_Mordor_Armor_Medium</li>
+				<li>LOTR_Mordor_Armor_Heavy</li>
 				<li>MedievalMilitary</li>
 				<li>MedievalMilitaryAdvanced</li>
 				<li>MedievalPrestigeCombatGear</li>
@@ -253,6 +263,8 @@
 				<li>Shell</li>
 			</layers>
 			<tags>
+				<li>LOTR_Mordor_MorgulArmor</li>
+				<li>LOTR_Mordor_Armor_Heavy</li>
 				<li>MedievalMilitary</li>
 				<li>MedievalMilitaryAdvanced</li>
 				<li>MedievalPrestigeCombatGear</li>

@@ -181,25 +181,26 @@
 				<commonality>100</commonality>
 				<options>
 					<!-- ==== T1 ==== -->
-					<LOTR_Gondor_Militiaman>15</LOTR_Gondor_Militiaman>
-					<LOTR_Gondor_Footman>50</LOTR_Gondor_Footman>
-					<LOTR_Gondor_Watchman>50</LOTR_Gondor_Watchman>
+					<LOTR_Mordor_Grunt>15</LOTR_Mordor_Grunt>
+					<LOTR_Mordor_Warrior>50</LOTR_Mordor_Warrior>
+					<LOTR_Mordor_Hunter>50</LOTR_Mordor_Hunter>
 					<!-- ==== T2 ==== -->
-					<LOTR_Gondor_Bowman>30</LOTR_Gondor_Bowman>
-					<LOTR_Gondor_Swordsman>40</LOTR_Gondor_Swordsman>
-					<LOTR_Gondor_Spearman>40</LOTR_Gondor_Spearman>
+					<LOTR_Mordor_Archer>30</LOTR_Mordor_Archer>
+					<LOTR_Mordor_Raider>40</LOTR_Mordor_Raider>
+					<LOTR_Mordor_Spearman>40</LOTR_Mordor_Spearman>
 					<!-- ==== T3 ==== -->
-					<LOTR_Gondor_Archer>20</LOTR_Gondor_Archer>
-					<LOTR_Gondor_VeteranSwordsman>30</LOTR_Gondor_VeteranSwordsman>
-					<LOTR_Gondor_VeteranSwordsman2H>20</LOTR_Gondor_VeteranSwordsman2H>
-					<LOTR_Gondor_VeteranSpearman>30</LOTR_Gondor_VeteranSpearman>
-					<LOTR_Gondor_Standard>10</LOTR_Gondor_Standard>
+					<LOTR_Mordor_Marksman>20</LOTR_Mordor_Marksman>
+					<LOTR_Mordor_Ravager>30</LOTR_Mordor_Ravager>
+					<LOTR_Mordor_Ravager2H>20</LOTR_Mordor_Ravager2H>
+					<LOTR_Mordor_Reaper>30</LOTR_Mordor_Reaper>
+					<LOTR_Mordor_Standard>10</LOTR_Mordor_Standard>
 					<!-- ==== T4 ==== -->
-					<LOTR_Gondor_CitadelGuard>20</LOTR_Gondor_CitadelGuard>
-					<LOTR_Gondor_FountainGuard>25</LOTR_Gondor_FountainGuard>
-					<LOTR_Gondor_FountainGuard2H>15</LOTR_Gondor_FountainGuard2H>
+					<LOTR_Mordor_Executioner>20</LOTR_Mordor_Executioner>
+					<LOTR_Mordor_Darkblade>25</LOTR_Mordor_Darkblade>
+					<LOTR_Mordor_Darkblade2H>15</LOTR_Mordor_Darkblade2H>
 					<!-- ==== T5 ==== -->
-					<LOTR_Gondor_Steward>10</LOTR_Gondor_Steward>
+					<LOTR_Mordor_Overseer>15</LOTR_Mordor_Overseer>
+					<LOTR_Mordor_DarkLord>10</LOTR_Mordor_DarkLord>
 				</options>
 			</li>
 
@@ -209,49 +210,49 @@
 				<commonality>60</commonality>
 				<options>
 					<!-- ==== T1 ==== -->
-					<LOTR_Gondor_Militiaman>20</LOTR_Gondor_Militiaman>
-					<LOTR_Gondor_Footman>50</LOTR_Gondor_Footman>
+					<LOTR_Mordor_Grunt>20</LOTR_Mordor_Grunt>
+					<LOTR_Mordor_Warrior>50</LOTR_Mordor_Warrior>
 					<!-- ==== T2 ==== -->
-					<LOTR_Gondor_Swordsman>40</LOTR_Gondor_Swordsman>
-					<LOTR_Gondor_Spearman>40</LOTR_Gondor_Spearman>
+					<LOTR_Mordor_Raider>40</LOTR_Mordor_Raider>
+					<LOTR_Mordor_Spearman>40</LOTR_Mordor_Spearman>
 					<!-- ==== T3 ==== -->
-					<LOTR_Gondor_VeteranSwordsman>30</LOTR_Gondor_VeteranSwordsman>
-					<LOTR_Gondor_VeteranSwordsman2H>20</LOTR_Gondor_VeteranSwordsman2H>
-					<LOTR_Gondor_VeteranSpearman>30</LOTR_Gondor_VeteranSpearman>
-					<LOTR_Gondor_Standard>10</LOTR_Gondor_Standard>
+					<LOTR_Mordor_Ravager>30</LOTR_Mordor_Ravager>
+					<LOTR_Mordor_Ravager2H>20</LOTR_Mordor_Ravager2H>
+					<LOTR_Mordor_Reaper>30</LOTR_Mordor_Reaper>
+					<LOTR_Mordor_Standard>10</LOTR_Mordor_Standard>
 					<!-- ==== T4 ==== -->
-					<LOTR_Gondor_CitadelGuard>20</LOTR_Gondor_CitadelGuard>
-					<LOTR_Gondor_FountainGuard>25</LOTR_Gondor_FountainGuard>
-					<LOTR_Gondor_FountainGuard2H>15</LOTR_Gondor_FountainGuard2H>
+					<LOTR_Mordor_Executioner>20</LOTR_Mordor_Executioner>
+					<LOTR_Mordor_Darkblade>25</LOTR_Mordor_Darkblade>
+					<LOTR_Mordor_Darkblade2H>15</LOTR_Mordor_Darkblade2H>
 					<!-- ==== T5 ==== -->
-					 <LOTR_Gondor_General>15</LOTR_Gondor_General>
-					<LOTR_Gondor_Steward>10</LOTR_Gondor_Steward>
+					<LOTR_Mordor_Overseer>15</LOTR_Mordor_Overseer>
+					<LOTR_Mordor_DarkLord>10</LOTR_Mordor_DarkLord>
 				</options>
 			</li>
 			<li>
 				<kindDef>Peaceful</kindDef>
 				<options>
 					<!-- ==== T1 ==== -->
-					<LOTR_Gondor_Militiaman>25</LOTR_Gondor_Militiaman>
-					<LOTR_Gondor_Footman>50</LOTR_Gondor_Footman>
-					<LOTR_Gondor_Watchman>50</LOTR_Gondor_Watchman>
+					<LOTR_Mordor_Grunt>25</LOTR_Mordor_Grunt>
+					<LOTR_Mordor_Warrior>50</LOTR_Mordor_Warrior>
+					<LOTR_Mordor_Hunter>50</LOTR_Mordor_Hunter>
 					<!-- ==== T2 ==== -->
-					<LOTR_Gondor_Bowman>30</LOTR_Gondor_Bowman>
-					<LOTR_Gondor_Swordsman>40</LOTR_Gondor_Swordsman>
-					<LOTR_Gondor_Spearman>40</LOTR_Gondor_Spearman>
+					<LOTR_Mordor_Archer>30</LOTR_Mordor_Archer>
+					<LOTR_Mordor_Raider>40</LOTR_Mordor_Raider>
+					<LOTR_Mordor_Spearman>40</LOTR_Mordor_Spearman>
 					<!-- ==== T3 ==== -->
-					<LOTR_Gondor_Archer>20</LOTR_Gondor_Archer>
-					<LOTR_Gondor_VeteranSwordsman>30</LOTR_Gondor_VeteranSwordsman>
-					<LOTR_Gondor_VeteranSwordsman2H>20</LOTR_Gondor_VeteranSwordsman2H>
-					<LOTR_Gondor_VeteranSpearman>30</LOTR_Gondor_VeteranSpearman>
-					<LOTR_Gondor_Standard>10</LOTR_Gondor_Standard>
+					<LOTR_Mordor_Marksman>20</LOTR_Mordor_Marksman>
+					<LOTR_Mordor_Ravager>30</LOTR_Mordor_Ravager>
+					<LOTR_Mordor_Ravager2H>20</LOTR_Mordor_Ravager2H>
+					<LOTR_Mordor_Reaper>30</LOTR_Mordor_Reaper>
+					<LOTR_Mordor_Standard>10</LOTR_Mordor_Standard>
 					<!-- ==== T4 ==== -->
-					<LOTR_Gondor_CitadelGuard>20</LOTR_Gondor_CitadelGuard>
-					<LOTR_Gondor_FountainGuard>25</LOTR_Gondor_FountainGuard>
-					<LOTR_Gondor_FountainGuard2H>15</LOTR_Gondor_FountainGuard2H>
+					<LOTR_Mordor_Executioner>20</LOTR_Mordor_Executioner>
+					<LOTR_Mordor_Darkblade>25</LOTR_Mordor_Darkblade>
+					<LOTR_Mordor_Darkblade2H>15</LOTR_Mordor_Darkblade2H>
 					<!-- ==== T5 ==== -->
-					<LOTR_Gondor_General>15</LOTR_Gondor_General>
-					<LOTR_Gondor_Steward>10</LOTR_Gondor_Steward>
+					<LOTR_Mordor_Overseer>15</LOTR_Mordor_Overseer>
+					<LOTR_Mordor_DarkLord>10</LOTR_Mordor_DarkLord>
 				</options>
 			</li>
 			<li>
@@ -267,16 +268,16 @@
 				</carriers>
 				<guards>
 					<!-- ==== T1 ==== -->
-					<LOTR_Gondor_Footman>50</LOTR_Gondor_Footman>
-					<LOTR_Gondor_Watchman>50</LOTR_Gondor_Watchman>
+					<LOTR_Mordor_Warrior>50</LOTR_Mordor_Warrior>
+					<LOTR_Mordor_Hunter>50</LOTR_Mordor_Hunter>
 					<!-- ==== T2 ==== -->
-					<LOTR_Gondor_Bowman>30</LOTR_Gondor_Bowman>
-					<LOTR_Gondor_Swordsman>40</LOTR_Gondor_Swordsman>
-					<LOTR_Gondor_Spearman>40</LOTR_Gondor_Spearman>
+					<LOTR_Mordor_Archer>30</LOTR_Mordor_Archer>
+					<LOTR_Mordor_Raider>40</LOTR_Mordor_Raider>
+					<LOTR_Mordor_Spearman>40</LOTR_Mordor_Spearman>
 					<!-- ==== T3 ==== -->
-					<LOTR_Gondor_VeteranSwordsman>30</LOTR_Gondor_VeteranSwordsman>
-					<LOTR_Gondor_VeteranSpearman>30</LOTR_Gondor_VeteranSpearman>
-					<LOTR_Gondor_Standard>10</LOTR_Gondor_Standard>
+					<LOTR_Mordor_Marksman>30</LOTR_Mordor_Marksman>
+					<LOTR_Mordor_Ravager>30</LOTR_Mordor_Ravager>
+					<LOTR_Mordor_Reaper>10</LOTR_Mordor_Reaper>
 					<!-- ==== T4 ==== -->
 					<!-- ==== T5 ==== -->
 				</guards>
@@ -285,26 +286,26 @@
 				<kindDef>Settlement</kindDef>
 				<options>
 					<!-- ==== T1 ==== -->
-					<LOTR_Gondor_Militiaman>30</LOTR_Gondor_Militiaman>
-					<LOTR_Gondor_Footman>30</LOTR_Gondor_Footman>
-					<LOTR_Gondor_Watchman>30</LOTR_Gondor_Watchman>
+					<LOTR_Mordor_Grunt>30</LOTR_Mordor_Grunt>
+					<LOTR_Mordor_Warrior>30</LOTR_Mordor_Warrior>
+					<LOTR_Mordor_Hunter>30</LOTR_Mordor_Hunter>
 					<!-- ==== T2 ==== -->
-					<LOTR_Gondor_Bowman>25</LOTR_Gondor_Bowman>
-					<LOTR_Gondor_Swordsman>30</LOTR_Gondor_Swordsman>
-					<LOTR_Gondor_Spearman>30</LOTR_Gondor_Spearman>
+					<LOTR_Mordor_Archer>25</LOTR_Mordor_Archer>
+					<LOTR_Mordor_Raider>30</LOTR_Mordor_Raider>
+					<LOTR_Mordor_Spearman>30</LOTR_Mordor_Spearman>
 					<!-- ==== T3 ==== -->
-					<LOTR_Gondor_Archer>30</LOTR_Gondor_Archer>
-					<LOTR_Gondor_VeteranSwordsman>35</LOTR_Gondor_VeteranSwordsman>
-					<LOTR_Gondor_VeteranSwordsman2H>20</LOTR_Gondor_VeteranSwordsman2H>
-					<LOTR_Gondor_VeteranSpearman>35</LOTR_Gondor_VeteranSpearman>
-					<LOTR_Gondor_Standard>10</LOTR_Gondor_Standard>
+					<LOTR_Mordor_Archer>30</LOTR_Mordor_Archer>
+					<LOTR_Mordor_Ravager>35</LOTR_Mordor_Ravager>
+					<LOTR_Mordor_Ravager2H>20</LOTR_Mordor_Ravager2H>
+					<LOTR_Mordor_Reaper>35</LOTR_Mordor_Reaper>
+					<LOTR_Mordor_Standard>10</LOTR_Mordor_Standard>
 					<!-- ==== T4 ==== -->
-					<LOTR_Gondor_CitadelGuard>30</LOTR_Gondor_CitadelGuard>
-					<LOTR_Gondor_FountainGuard>35</LOTR_Gondor_FountainGuard>
-					<LOTR_Gondor_FountainGuard2H>25</LOTR_Gondor_FountainGuard2H>
+					<LOTR_Mordor_Executioner>30</LOTR_Mordor_Executioner>
+					<LOTR_Mordor_Darkblade>35</LOTR_Mordor_Darkblade>
+					<LOTR_Mordor_Darkblade2H>25</LOTR_Mordor_Darkblade2H>
 					<!-- ==== T5 ==== -->
-					<LOTR_Gondor_General>50</LOTR_Gondor_General>
-					<LOTR_Gondor_Steward>60</LOTR_Gondor_Steward>
+					<LOTR_Mordor_Overseer>50</LOTR_Mordor_Overseer>
+					<LOTR_Mordor_DarkLord>60</LOTR_Mordor_DarkLord>
 				</options>
 			</li>
 		</pawnGroupMakers>

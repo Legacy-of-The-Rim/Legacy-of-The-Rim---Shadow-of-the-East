@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<PawnKindDef ParentName="BasePlayerPawnKind">
+		<defName>LOTR_MordorianColonist</defName>
+		<label>mordorian</label>
+		<race>Snaga Orc</race>
+		<defaultFactionType>LOTR_PlayerGondorFaction</defaultFactionType>
+		<backstoryCategories>
+			<li>MordorLow</li>
+		</backstoryCategories>s
+		<chemicalAddictionChance>0.15</chemicalAddictionChance>
+
+		<apparelMoney>150~500</apparelMoney>
+		<apparelTags>
+			<li>Neolithic</li>
+		</apparelTags>
+
+		<backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+		<techHediffsChance>0.0</techHediffsChance>
+		<initialResistanceRange>6~10</initialResistanceRange>
+
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+	</PawnKindDef>
+
+</Defs>

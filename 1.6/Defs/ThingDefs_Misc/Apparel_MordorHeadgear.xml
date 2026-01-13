@@ -39,6 +39,8 @@
         <li>Overhead</li>
       </layers>
       <tags>
+        <li>LOTR_Mordor_Armor_Light</li>
+        <li>LOTR_Mordor_ScrapHelm</li>
         <li>MedievalBasic</li>
       </tags>
       <defaultOutfitTags>
@@ -85,6 +87,9 @@
         <li>Overhead</li>
       </layers>
       <tags>
+        <li>LOTR_Mordor_Armor_Light</li>
+        <li>LOTR_Mordor_Armor_Medium</li>
+        <li>LOTR_Mordor_RaiderHelm</li>
         <li>MedievalBasic</li>
       </tags>
       <defaultOutfitTags>
@@ -131,6 +136,8 @@
         <li>Overhead</li>
       </layers>
       <tags>
+        <li>LOTR_Mordor_Armor_Medium</li>
+        <li>LOTR_Mordor_WarHelm</li>
         <li>MedievalBasic</li>
       </tags>
       <defaultOutfitTags>
@@ -177,6 +184,9 @@
         <li>Overhead</li>
       </layers>
       <tags>
+      <li>LOTR_Mordor_Armor_Medium</li>
+      <li>LOTR_Mordor_Armor_Heavy</li>
+      <li>LOTR_Mordor_Greathelm</li>
 			<li>MedievalMilitary</li>
 			<li>MedievalMilitaryAdvanced</li>
 			<li>MedievalPrestigeCombatGear</li>
@@ -225,6 +235,8 @@
         <li>Overhead</li>
       </layers>
       <tags>
+      <li>LOTR_Mordor_Armor_Heavy</li>
+      <li>LOTR_Mordor_MorgulHelm</li>
 			<li>MedievalMilitary</li>
 			<li>MedievalMilitaryAdvanced</li>
 			<li>MedievalPrestigeCombatGear</li>

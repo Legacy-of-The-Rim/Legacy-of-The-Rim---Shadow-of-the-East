@@ -39,6 +39,7 @@
 			</layers>
 			<tags>
 				<li>LOTR_Handwear_MordorBracersLight</li>
+				<li>LOTR_Mordor_Armor_Light</li>
 				<li>MedievalBasic</li>
 				<li>MedievalAdvanced</li>
 				<li>MedievalMilitaryBasic</li>
@@ -97,6 +98,7 @@
 			</layers>
 			<tags>
 				<li>LOTR_Handwear_MordorBracersMedium</li>
+				<li>LOTR_Mordor_Armor_Medium</li>
 				<li>MedievalMilitaryBasic</li>
 				<li>MedievalMilitaryDecent</li>
 			</tags>
@@ -152,6 +154,7 @@
 			</layers>
 			<tags>
 				<li>LOTR_Handwear_MordorBracersHeavy</li>
+				<li>LOTR_Mordor_Armor_Heavy</li>
 				<li>MedievalMilitaryAdvanced</li>
 				<li>MedievalPrestigeCombatGear</li>
 			</tags>

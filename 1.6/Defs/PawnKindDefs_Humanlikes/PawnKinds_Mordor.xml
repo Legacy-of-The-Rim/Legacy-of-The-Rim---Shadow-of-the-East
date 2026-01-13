@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<PawnKindDef Name="LOTR_MordorPawnKindBase" Abstract="True">
+		<race>Snaga Orc</race>
+		<defaultFactionType>LOTR_Mordor</defaultFactionType>
+		<backstoryCategories>
+			<li>MordorLow</li>
+		</backstoryCategories>
+		<minGenerationAge>21</minGenerationAge>
+		<maxGenerationAge>70</maxGenerationAge>
+		<chemicalAddictionChance>0.15</chemicalAddictionChance>
+		<invNutrition>2.55</invNutrition>
+		<invFoodDef>MealSimple</invFoodDef>
+		<apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+		<apparelIgnorePollution>true</apparelIgnorePollution>
+		<disallowedTraits>
+			<li>Wimp</li>
+			<li>Nudist</li>
+		</disallowedTraits>
+		<requiredWorkTags>
+			<li>Violent</li>
+		</requiredWorkTags>
+	</PawnKindDef>
+
+
+	<!-- Low-tier - merchant, squire -->
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Merchant</defName>
+		<label>merchant</label>
+		<combatPower>30</combatPower>
+		<trader>true</trader>
+		<isFighter>false</isFighter>
+		<gearHealthRange>0.6~1</gearHealthRange>
+		<apparelMoney>300~550</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_FurArmor</li>
+			<li>LOTR_Mordor_RaiderHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_MordorBracersLight</li>
+			<li>LOTR_Footwear_MordorBootsLight</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_FurArmor</li>
+			<li>LOTR_Mordor_RaiderHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li>LOTR_Handwear_MordorBracersLight</li>
+			<li>LOTR_Footwear_MordorBootsLight</li>
+		</apparelRequired>
+		<weaponMoney>200~350</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_HookedGutterblade</li>
+		</weaponTags>
+		<modExtensions Inherit="False" />
+		<initialWillRange>1~3</initialWillRange>
+		<initialResistanceRange>5~9</initialResistanceRange>
+	</PawnKindDef>
+
+
+	<!-- ===== Soldiers ===== -->
+
+
+	<!-- ========================= TIER 1 ================================ -->
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Grunt</defName>
+		<label>orc grunt</label>
+		<combatPower>25</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<isFighter>true</isFighter>
+		<gearHealthRange>0.6~1.5</gearHealthRange>
+		<apparelMoney>200~400</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Rags</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Footwear_MordorBootsLight</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_Rags</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Footwear_MordorBootsLight</li>
+		</apparelRequired>
+		<weaponMoney>100~150</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Gondor_SwordFootman</li>
+		</weaponTags>
+		<initialWillRange>2~3</initialWillRange>
+		<initialResistanceRange>6~15</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>3~6</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Warrior</defName>
+		<label>warrior</label>
+		<combatPower>45</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<isFighter>true</isFighter>
+		<gearHealthRange>0.6~1.5</gearHealthRange>
+		<apparelMoney>400~600</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Light</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_FurArmor</li>
+			<li>LOTR_Mordor_RaiderHelm</li>
+			<li>LOTR_Shield_Mordor2a</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+		</apparelRequired>
+		<weaponMoney>150~250</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_BroadGutterblade</li>
+		</weaponTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>10~18</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>5~8</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Hunter</defName>
+		<label>hunter</label>
+		<combatPower>45</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<!--itemQuality>Good</itemQuality-->
+		<!--isFighter>true</isFighter-->
+		<gearHealthRange>0.6~1.5</gearHealthRange>
+		<apparelMoney>400~600</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Light</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_FurArmor</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+		</apparelRequired>
+		<weaponMoney>150~250</weaponMoney>
+		<weaponTags>
+			<li>LOTR_RangedWeapon_Mordor_Bow</li>
+		</weaponTags>
+		<initialWillRange>0~1</initialWillRange>
+		<initialResistanceRange>10~17</initialResistanceRange>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>6~9</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<!-- ========================= TIER 2 ================================ -->
+	
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Archer</defName>
+		<label>archer</label>
+		<combatPower>55</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>500~800</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Medium</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_FurArmor</li>
+			<li>LOTR_Mordor_RaiderHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>200~350</weaponMoney>
+		<weaponTags>
+			<li>LOTR_RangedWeapon_Mordor_WarBow</li>
+		</weaponTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>10~18</initialResistanceRange>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>2~12</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Raider</defName>
+		<label>raider</label>
+		<combatPower>55</combatPower>
+		<isFighter>true</isFighter>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>700~1000</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Medium</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_FurArmor</li>
+			<li>LOTR_Mordor_RaiderHelm</li>
+			<li>LOTR_Shield_Mordor3a</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>200~350</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_BroadGutterblade</li>
+			<li>LOTR_MeleeWeapon_Mordor_HookedGutterblade</li>
+			<li>LOTR_MeleeWeapon_Mordor_WornGutterblade</li>
+		</weaponTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>10~18</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>2~12</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Spearman</defName>
+		<label>spearman</label>
+		<combatPower>55</combatPower>
+		<isFighter>true</isFighter>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>700~1000</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Medium</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_FurArmor</li>
+			<li>LOTR_Mordor_RaiderHelm</li>
+			<li>LOTR_Shield_Mordor3a</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>200~350</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_BarbedSpear</li>
+		</weaponTags>
+		<initialWillRange>2~4</initialWillRange>
+		<initialResistanceRange>10~18</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>2~12</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<!-- ========================= TIER 3 ================================ -->
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Marksman</defName>
+		<label>marksman</label>
+		<combatPower>70</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>700~1000</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Light</li>
+			<li>LOTR_Mordor_Armor_Medium</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_Chainmail</li>
+			<li>LOTR_Mordor_WarHelm</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>260~400</weaponMoney>
+		<weaponTags>
+			<li>LOTR_RangedWeapon_Mordor_WarBow</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>19~25</initialResistanceRange>
+		<disallowedTraits>
+			<li>Brawler</li>
+		</disallowedTraits>
+		<skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>8~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Ravager</defName>
+		<label>ravager</label>
+		<combatPower>70</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>700~1000</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Light</li>
+			<li>LOTR_Mordor_Armor_Medium</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_Chainmail</li>
+			<li>LOTR_Mordor_WarHelm</li>
+			<li>LOTR_Shield_Mordor3a</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>260~400</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_Maul</li>
+			<li>LOTR_MeleeWeapon_Mordor_CurvedHatchet</li>
+			<li>LOTR_MeleeWeapon_Mordor_HeavyHatchet</li>
+			<li>LOTR_MeleeWeapon_Mordor_WornGutterblade</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>13~20</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>6~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Ravager2H</defName>
+		<label>ravager 2H</label>
+		<combatPower>70</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>700~1000</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Light</li>
+			<li>LOTR_Mordor_Armor_Medium</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_Chainmail</li>
+			<li>LOTR_Mordor_WarHelm</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>260~400</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_Battleaxe</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>13~20</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>6~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Reaper</defName>
+		<label>repaer</label>
+		<combatPower>70</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>700~1000</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Light</li>
+			<li>LOTR_Mordor_Armor_Medium</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_Chainmail</li>
+			<li>LOTR_Mordor_WarHelm</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>260~400</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_Poleaxe</li>
+			<li>LOTR_MeleeWeapon_Mordor_Cleaver</li>
+			<li>LOTR_MeleeWeapon_Mordor_HookedBlade</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>13~20</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>6~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Standard</defName>
+		<label>standard bearer</label>
+		<combatPower>70</combatPower>
+		<canBeSapper>false</canBeSapper>
+		<isFighter>true</isFighter>
+		<gearHealthRange>0.8~1.8</gearHealthRange>
+		<apparelMoney>700~1000</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Light</li>
+			<li>LOTR_Mordor_Armor_Medium</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_Chainmail</li>
+			<li>LOTR_Mordor_WarHelm</li>
+			<li>LOTR_Shield_Mordor3a</li>
+			<li>LOTR_Apparel_ChaussesChain</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>260~400</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_Standard</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>13~20</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>6~16</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+
+	<!-- ========================= TIER 4 ================================ -->
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Executioner</defName>
+		<label>executioner</label>
+		<combatPower>80</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<apparelMoney>800~1400</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Heavy</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_PlateArmor</li>
+			<li>LOTR_Mordor_Greathelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>350~550</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_HeavyMace</li>
+		</weaponTags>
+		<initialWillRange>4~6</initialWillRange>
+		<initialResistanceRange>16~22</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>8~17</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Darkblade</defName>
+		<label>darkblade</label>
+		<combatPower>80</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<apparelMoney>800~1400</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Heavy</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_PlateArmor</li>
+			<li>LOTR_Mordor_Greathelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Shield_Mordor1a</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>350~550</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_HeavyHatchet</li>
+		</weaponTags>
+		<initialWillRange>4~6</initialWillRange>
+		<initialResistanceRange>16~22</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>8~17</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Darkblade2H</defName>
+		<label>darkblade 2H</label>
+		<combatPower>80</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<apparelMoney>800~1400</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Heavy</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_PlateArmor</li>
+			<li>LOTR_Mordor_Greathelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Shield_Mordor1a</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>350~550</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_Battleaxe</li>
+		</weaponTags>
+		<initialWillRange>4~6</initialWillRange>
+		<initialResistanceRange>16~22</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>8~17</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+
+	<!-- ========================= TIER 5 ================================ -->
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_Overseer</defName>
+		<label>overseer</label>
+		<combatPower>95</combatPower>
+		<canBeSapper>true</canBeSapper>
+		<apparelMoney>1000~1800</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Heavy</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_MorgulArmor</li>
+			<li>LOTR_Mordor_MorgulHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Footwear_MordorBootsHeavy</li>
+			<li>LOTR_Handwear_MordorBracersHeavy</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>450~600</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_HeavyMace</li>
+			<li>LOTR_MeleeWeapon_Mordor_Battleaxe</li>
+		</weaponTags>
+		<initialWillRange>4~6</initialWillRange>
+		<initialResistanceRange>16~25</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>12~18</range>
+			</li>
+			<li>
+				<skill>Social</skill>
+				<range>5~12</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="LOTR_MordorPawnKindBase">
+		<defName>LOTR_Mordor_DarkLord</defName>
+		<label>dark lord</label>
+		<combatPower>110</combatPower>
+		<minGenerationAge>30</minGenerationAge>
+		<maxGenerationAge>70</maxGenerationAge>
+		<itemQuality>Good</itemQuality>
+		<factionLeader>true</factionLeader>
+		<apparelMoney>1400~2200</apparelMoney>
+		<apparelTags>
+			<li>LOTR_Mordor_Armor_Heavy</li>
+		</apparelTags>
+		<apparelRequired>
+			<li>LOTR_Mordor_MorgulArmor</li>
+			<li>LOTR_Mordor_MorgulHelm</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPlate</li>
+			<li>LOTR_Footwear_MordorBootsHeavy</li>
+			<li>LOTR_Handwear_MordorBracersHeavy</li>
+			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
+		</apparelRequired>
+		<weaponMoney>500~700</weaponMoney>
+		<weaponTags>
+			<li>LOTR_MeleeWeapon_Mordor_HeavyMace</li>
+		</weaponTags>
+		<initialWillRange>3~5</initialWillRange>
+		<initialResistanceRange>16~25</initialResistanceRange>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>14~18</range>
+			</li>
+			<li>
+				<skill>Social</skill>
+				<range>8~14</range>
+			</li>
+		</skills>
+	</PawnKindDef>
+
+</Defs>

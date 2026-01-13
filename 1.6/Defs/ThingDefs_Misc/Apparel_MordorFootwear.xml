@@ -40,6 +40,7 @@
 			</layers>
 			<tags>
 				<li>LOTR_Footwear_MordorBootsLight</li>
+				<li>LOTR_Mordor_Armor_Light</li>
 				<li>MedievalBasic</li>
 				<li>MedievalAdvanced</li>
 				<li>MedievalMilitaryBasic</li>
@@ -98,6 +99,7 @@
 			</layers>
 			<tags>
 				<li>LOTR_Footwear_MordorBootsMedium</li>
+				<li>LOTR_Mordor_Armor_Medium</li>
 				<li>MedievalMilitaryBasic</li>
 				<li>MedievalMilitaryDecent</li>
 			</tags>
@@ -154,6 +156,7 @@
 			</layers>
 			<tags>
 				<li>LOTR_Footwear_MordorBootsHeavy</li>
+				<li>LOTR_Mordor_Armor_Heavy</li>
 				<li>MedievalMilitaryAdvanced</li>
 				<li>MedievalPrestigeCombatGear</li>
 			</tags>
