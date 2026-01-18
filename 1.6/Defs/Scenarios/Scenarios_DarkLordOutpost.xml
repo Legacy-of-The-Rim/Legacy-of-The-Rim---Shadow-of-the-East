@@ -17,10 +17,25 @@
 			<parts>
 
 				<!-- Config pages -->
-				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
-					<def>ConfigPage_ConfigureStartingPawns</def>
-					<pawnCount>6</pawnCount>
-					<pawnChoiceCount>8</pawnChoiceCount>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_Xenotypes">
+					<def>ConfigurePawnsXenotypes</def>
+					<pawnChoiceCount>6</pawnChoiceCount>
+					<customSummary>Start with 6 snaga orcs of any age.</customSummary>
+					<overrideKinds>
+						<li>
+							<xenotype>LOTR_Mordor_Snaga_Xenotype</xenotype>
+							<pawnKind>LOTR_MordorianColonist</pawnKind>
+						</li>
+					</overrideKinds>
+					<xenotypeCounts>
+						<li>
+							<xenotype>LOTR_Mordor_Snaga_Xenotype</xenotype>
+							<count>6</count>
+							<description>non-baby snaga orc</description>
+							<requiredAtStart>true</requiredAtStart>
+							<allowedDevelopmentalStages>Adult, Child</allowedDevelopmentalStages>
+						</li>
+					</xenotypeCounts>
 				</li>
 
 				<!-- Player starting arrival method -->
@@ -45,14 +60,14 @@
 				<!-- Starting weapons -->
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
-					<thingDef>LOTR_MeleeWeapon_Mordor_Sword</thingDef>
+					<thingDef>LOTR_MeleeWeapon_Mordor_BroadGutterblade</thingDef>
 					<stuff>Steel</stuff>
 					<count>3</count>
 				</li>
 
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
-					<thingDef>LOTR_MeleeWeapon_Mordor_Spear</thingDef>
+					<thingDef>LOTR_MeleeWeapon_Mordor_Knife</thingDef>
 					<stuff>Steel</stuff>
 					<count>2</count>
 				</li>
@@ -62,6 +77,7 @@
 					<thingDef>LOTR_RangedWeapon_Mordor_Bow</thingDef>
 					<count>1</count>
 				</li>
+
 
 				<!-- Starting animals (optional war beasts / pack animals) -->
 				<li Class="ScenPart_StartingAnimal">

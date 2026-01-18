@@ -70,7 +70,7 @@
 		<forcedMemes>
 			<li MayRequire="Ludeon.RimWorld.Ideology">Supremacist</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">Raider</li>
-			<li MayRequire="VanillaExpanded.VMemesE">VFE_BloodCourt</li>
+			<li MayRequire="VanillaExpanded.VMemesE">VME_BloodCourt</li>
 		</forcedMemes>
 		<!--requiredPreceptsOnly>true</requiredPreceptsOnly-->
 		<disallowedPrecepts>

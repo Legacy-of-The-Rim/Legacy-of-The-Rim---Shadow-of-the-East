@@ -13,19 +13,19 @@
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ScenarioDef[defName="LOTR_MordorForwardCamp"]/scenario/parts/li/stuff[text()="Steel"]</xpath>
 		<value>
-			<li>DankPyon_IronIngot</li>
+			<stuff>DankPyon_IronIngot</stuff>
 		</value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ScenarioDef[defName="LOTR_MordorForwardCamp"]/scenario/parts/li/thingDef[text()="Steel"]</xpath>
 		<value>
-			<li>DankPyon_IronIngot</li>
+			<thingDef>DankPyon_IronIngot</thingDef>
 		</value>
 	</Operation>
 
 	<!-- Furniture now require iron instead of steel -->
-	<Operation Class="PatchOperationReplace">
+	<Operation Class="PatchOperationSetName">
 		<xpath>Defs/ThingDef[
 			defName="LOTR_OrcTable1x2c" 
 			or defName="LOTR_OrcTable2x2c" 
@@ -45,16 +45,14 @@
 			or defName="LOTR_OrcBellows"
 			or defName="LOTR_OrcToolTable"
 			or defName="LOTR_OrcWorkbench"]/costList/Steel</xpath>
-		<value>
-			<li>DankPyon_IronIngot</li>
-		</value>
+			<name>DankPyon_IronIngot</name>
 	</Operation>
 
 	<!-- Orc trader offers iron instead of steel-->
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/TraderKindDef[defName="LOTR_Base_Orc_Standard"]/stockGenerators/li/thingDef[text()="Steel"]</xpath>
 		<value>
-			<li>DankPyon_IronIngot</li>
+			<thingDef>DankPyon_IronIngot</thingDef>
 		</value>
 	</Operation>
 

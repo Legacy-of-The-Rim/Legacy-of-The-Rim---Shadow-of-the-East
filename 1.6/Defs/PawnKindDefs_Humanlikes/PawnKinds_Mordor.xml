@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<PawnKindDef Name="LOTR_MordorPawnKindBase" Abstract="True">
-		<race>Snaga Orc</race>
+		<race>Human</race>
 		<defaultFactionType>LOTR_Mordor</defaultFactionType>
 		<backstoryCategories>
 			<li>MordorLow</li>
@@ -83,7 +83,8 @@
 		</apparelRequired>
 		<weaponMoney>100~150</weaponMoney>
 		<weaponTags>
-			<li>LOTR_MeleeWeapon_Gondor_SwordFootman</li>
+			<li>LOTR_MeleeWeapon_Mordor_Knife</li>
+			<li>LOTR_MeleeWeapon_Mordor_BroadGutterblade</li>
 		</weaponTags>
 		<initialWillRange>2~3</initialWillRange>
 		<initialResistanceRange>6~15</initialResistanceRange>
@@ -321,7 +322,7 @@
 			<li>LOTR_Apparel_Underpants</li>
 			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
-		<weaponMoney>260~400</weaponMoney>
+		<weaponMoney>300~400</weaponMoney>
 		<weaponTags>
 			<li>LOTR_MeleeWeapon_Mordor_Maul</li>
 			<li>LOTR_MeleeWeapon_Mordor_CurvedHatchet</li>
@@ -356,7 +357,7 @@
 			<li>LOTR_Apparel_Underpants</li>
 			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
-		<weaponMoney>260~400</weaponMoney>
+		<weaponMoney>300~400</weaponMoney>
 		<weaponTags>
 			<li>LOTR_MeleeWeapon_Mordor_Battleaxe</li>
 		</weaponTags>
@@ -388,7 +389,7 @@
 			<li>LOTR_Apparel_Underpants</li>
 			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
-		<weaponMoney>260~400</weaponMoney>
+		<weaponMoney>300~400</weaponMoney>
 		<weaponTags>
 			<li>LOTR_MeleeWeapon_Mordor_Poleaxe</li>
 			<li>LOTR_MeleeWeapon_Mordor_Cleaver</li>
@@ -424,7 +425,7 @@
 			<li>LOTR_Apparel_Underpants</li>
 			<li MayRequire="DankPyon.Medieval.Overhaul">Dankpyon_Apparel_Gambeson</li> 
 		</apparelRequired>
-		<weaponMoney>260~400</weaponMoney>
+		<weaponMoney>300~400</weaponMoney>
 		<weaponTags>
 			<li>LOTR_MeleeWeapon_Mordor_Standard</li>
 		</weaponTags>

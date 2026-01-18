@@ -16,7 +16,7 @@
 			<li>OriginTribal</li>
 		</allowedPlaceTags>
 		<iconPath>MapIcons/MordorCastle</iconPath>
-		<iconColor>(240, 240, 240)</iconColor>
+		<iconColor>(40, 40, 40)</iconColor>
 		<thingStyleCategories>
 			<li MayRequire="Ludeon.RimWorld.Ideology">
 				<category>Rustic</category>

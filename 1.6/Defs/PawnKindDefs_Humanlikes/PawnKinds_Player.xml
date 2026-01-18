@@ -4,15 +4,26 @@
 	<PawnKindDef ParentName="BasePlayerPawnKind">
 		<defName>LOTR_MordorianColonist</defName>
 		<label>mordorian</label>
-		<race>Snaga Orc</race>
-		<defaultFactionType>LOTR_PlayerGondorFaction</defaultFactionType>
+		<race>Human</race>
+		<xenotypeSet>
+			<xenotypeChances>
+				<LOTR_Mordor_Snaga_Xenotype>999</LOTR_Mordor_Snaga_Xenotype>
+			</xenotypeChances>
+		</xenotypeSet>
+		<defaultFactionType>LOTR_PlayerMordorFaction</defaultFactionType>
 		<backstoryCategories>
 			<li>MordorLow</li>
-		</backstoryCategories>s
+		</backstoryCategories>
 		<chemicalAddictionChance>0.15</chemicalAddictionChance>
 
 		<apparelMoney>150~500</apparelMoney>
 		<apparelTags>
+			<li>LOTR_Mordor_Armor_Light</li>
+			<li>LOTR_Mordor_FurArmor</li>
+			<li>LOTR_Mordor_RaiderHelm</li>
+			<li>LOTR_Shield_Mordor2a</li>
+			<li>LOTR_Apparel_Underpants</li>
+			<li>LOTR_Apparel_ChaussesPadded</li>
 			<li>Neolithic</li>
 		</apparelTags>
 

@@ -8,7 +8,7 @@
 		<isPlayer>true</isPlayer>
 		<pawnSingular>mordorian</pawnSingular>
 		<pawnsPlural>mordorians</pawnsPlural>
-		<basicMemberKind>LOTR_MordorColonist</basicMemberKind>
+		<basicMemberKind>LOTR_MordorianColonist</basicMemberKind>
 		<techLevel>Medieval</techLevel>
 		<backstoryFilters>
 			<li>
@@ -17,6 +17,11 @@
 				</categories>
 			</li>
 		</backstoryFilters>
+		<xenotypeSet Inherit="False">
+			<xenotypeChances>
+				<LOTR_Mordor_Snaga_Xenotype>999</LOTR_Mordor_Snaga_Xenotype>
+			</xenotypeChances>
+		</xenotypeSet>
 		<factionIconPath>MapIcons/MordorCastle</factionIconPath>
 		<settlementTexturePath>WorldObjects/MedievalSettlement</settlementTexturePath>
 		<playerInitialSettlementNameMaker>NamerInitialSettlementColony</playerInitialSettlementNameMaker>

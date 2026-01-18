@@ -2,7 +2,7 @@
 <Defs>
 
 	<RulePackDef>
-		<defName>LOTR_Namer_GondorSettlements</defName>
+		<defName>LOTR_Namer_MordorSettlements</defName>
 		<rulePack>
 			<rulesStrings>
 				<li>r_name->Barad-dur</li>
@@ -47,7 +47,7 @@
 	</RulePackDef>
 
 	<RulePackDef>
-		<defName>LOTR_NamerPersonHuman</defName>
+		<defName>LOTR_NamerPersonOrc</defName>
 		<include>
 		  <li>LOTR_NamerPersonLOTROrcUtility</li>
 		  <li>EmpireNameUtility</li>

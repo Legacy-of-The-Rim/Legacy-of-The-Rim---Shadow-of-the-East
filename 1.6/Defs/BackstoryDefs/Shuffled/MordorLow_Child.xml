@@ -11,6 +11,9 @@
       <Melee>1</Melee>
       <Social>-2</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -23,6 +26,9 @@
       <Plants>1</Plants>
       <Social>-1</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -35,6 +41,9 @@
       <Crafting>2</Crafting>
       <Social>-1</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -47,6 +56,9 @@
       <Construction>1</Construction>
       <Melee>1</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -59,6 +71,9 @@
       <Social>-3</Social>
       <Melee>1</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -71,6 +86,9 @@
       <Animals>2</Animals>
       <Melee>1</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -83,6 +101,9 @@
       <Construction>1</Construction>
       <Social>-2</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -95,6 +116,9 @@
       <Crafting>1</Crafting>
       <Medicine>1</Medicine>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -107,6 +131,9 @@
       <Social>1</Social>
       <Melee>1</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -119,6 +146,9 @@
       <Social>-1</Social>
       <Melee>2</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -131,6 +161,9 @@
       <Melee>2</Melee>
       <Social>-1</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -143,6 +176,9 @@
       <Construction>1</Construction>
       <Shooting>1</Shooting>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -155,6 +191,9 @@
       <Construction>2</Construction>
       <Social>-1</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -167,6 +206,9 @@
       <Social>1</Social>
       <Artistic>1</Artistic>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -179,6 +221,9 @@
       <Social>2</Social>
       <Melee>1</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -191,6 +236,9 @@
       <Melee>3</Melee>
       <Social>1</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -203,6 +251,9 @@
       <Social>1</Social>
       <Intellectual>1</Intellectual>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -215,6 +266,9 @@
       <Plants>2</Plants>
       <Medicine>1</Medicine>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -227,6 +281,9 @@
       <Social>-2</Social>
       <Melee>2</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -239,6 +296,9 @@
       <Melee>1</Melee>
       <Medicine>1</Medicine>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -251,6 +311,9 @@
       <Crafting>2</Crafting>
       <Social>-1</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -263,6 +326,9 @@
       <Construction>1</Construction>
       <Melee>1</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -275,6 +341,9 @@
       <Social>1</Social>
       <Melee>1</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -287,6 +356,9 @@
       <Plants>1</Plants>
       <Social>-2</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -299,6 +371,9 @@
       <Construction>2</Construction>
       <Social>-1</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -311,6 +386,9 @@
       <Construction>1</Construction>
       <Plants>1</Plants>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -323,6 +401,9 @@
       <Social>2</Social>
       <Intellectual>-1</Intellectual>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -335,6 +416,9 @@
       <Social>1</Social>
       <Crafting>1</Crafting>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -347,6 +431,9 @@
       <Social>2</Social>
       <Melee>1</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -359,6 +446,9 @@
       <Melee>3</Melee>
       <Social>-2</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -371,6 +461,9 @@
       <Social>-3</Social>
       <Melee>1</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -383,6 +476,9 @@
       <Crafting>1</Crafting>
       <Intellectual>1</Intellectual>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -395,6 +491,9 @@
       <Plants>2</Plants>
       <Social>-1</Social>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -407,6 +506,9 @@
       <Plants>2</Plants>
       <Medicine>1</Medicine>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -419,6 +521,9 @@
       <Artistic>2</Artistic>
       <Crafting>1</Crafting>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -431,6 +536,9 @@
       <Shooting>1</Shooting>
       <Crafting>1</Crafting>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -443,6 +551,9 @@
       <Social>1</Social>
       <Intellectual>1</Intellectual>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -455,6 +566,9 @@
       <Animals>2</Animals>
       <Melee>1</Melee>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
   <BackstoryDef>
@@ -467,6 +581,9 @@
       <Social>-2</Social>
       <Intellectual>1</Intellectual>
     </skillGains>
+    <spawnCategories>
+      <li>MordorLow</li>
+    </spawnCategories>
   </BackstoryDef>
 
 </Defs>
