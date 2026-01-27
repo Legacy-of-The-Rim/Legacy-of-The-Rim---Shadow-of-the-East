@@ -23,7 +23,7 @@
 			</xenotypeChances>
 		</xenotypeSet>
 		<factionIconPath>MapIcons/MordorCastle</factionIconPath>
-		<settlementTexturePath>WorldObjects/MedievalSettlement</settlementTexturePath>
+		<settlementTexturePath>MapIcons/LOTR_Settlement</settlementTexturePath>
 		<playerInitialSettlementNameMaker>NamerInitialSettlementColony</playerInitialSettlementNameMaker>
 		<factionNameMaker>NamerFactionTribal</factionNameMaker>
 		<settlementNameMaker>LOTR_Namer_MordorSettlements</settlementNameMaker>

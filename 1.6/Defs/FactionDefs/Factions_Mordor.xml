@@ -31,7 +31,7 @@
 			<li>LOTR_Mordor_DarkLord</li>
 		</fixedLeaderKinds>
 		<factionIconPath>MapIcons/MordorCastle</factionIconPath>
-		<settlementTexturePath>WorldObjects/MedievalSettlement</settlementTexturePath>
+		<settlementTexturePath>MapIcons/LOTR_Settlement</settlementTexturePath>
 		<allowedCultures>
 			<li>LOTR_Mordorian</li>
 		</allowedCultures>
