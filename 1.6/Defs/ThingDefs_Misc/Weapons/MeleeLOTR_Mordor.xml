@@ -336,7 +336,11 @@
 				<!--meleeReachRange>3</meleeReachRange-->
 			</li>
 		</tools>
-
+		<comps>
+			<li Class="GW40kHediffAura.CompProperties_ApparelGiveHediff">
+				<hediffDef>LOTR_Orcs_InspiringAura</hediffDef>
+			</li>
+		</comps>
 		<recipeMaker>
 			<researchPrerequisite>LOTR_OrcBasicSpears</researchPrerequisite>
 			<skillRequirements>

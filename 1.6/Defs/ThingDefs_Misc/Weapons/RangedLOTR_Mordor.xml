@@ -13,6 +13,7 @@
     <soundInteract>Bow_Large</soundInteract>
     <costList>
       <WoodLog>70</WoodLog>
+      <Steel>20</Steel>
     </costList>
     <thingSetMakerTags><li>RewardStandardQualitySuper</li></thingSetMakerTags>
     <statBases>

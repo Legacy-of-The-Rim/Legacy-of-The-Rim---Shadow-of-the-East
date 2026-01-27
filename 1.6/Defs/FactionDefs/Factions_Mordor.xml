@@ -71,20 +71,21 @@
 			<li MayRequire="Ludeon.RimWorld.Ideology">Supremacist</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">Raider</li>
 			<li MayRequire="VanillaExpanded.VMemesE">VME_BloodCourt</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">LOTR_ShadowOfTheEast</li>
 		</forcedMemes>
 		<!--requiredPreceptsOnly>true</requiredPreceptsOnly-->
 		<disallowedPrecepts>
-			<li MayRequire="Ludeon.RimWorld.Ideology">Lovin_FreeApproved</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Exalted</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Respected</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Approved</li>
-			<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDiversity_Standard</li>
-			<li MayRequire="Ludeon.RimWorld.Ideology">BodyMod_Approved</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">SleepAccelerator_Preferred</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">NeuralSupercharge_Preferred</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">AgeReversal_Demanded</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">Execution_Abhorrent</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">Execution_Horrible</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Abhorrent</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Horrible</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">Slavery_Disapproved</li>
 			<!-- Apparel -->
 			<li MayRequire="Ludeon.RimWorld.Ideology">ApparelDesired_Strong_Subordinate</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">ApparelDesired_Soft_Subordinate</li>

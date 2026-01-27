@@ -44,7 +44,8 @@
 			or defName="LOTR_OrcQuenchingBucket"
 			or defName="LOTR_OrcBellows"
 			or defName="LOTR_OrcToolTable"
-			or defName="LOTR_OrcWorkbench"]/costList/Steel</xpath>
+			or defName="LOTR_OrcWorkbench"
+			or defName="LOTR_RangedWeapon_Mordor_WarBow"]/costList/Steel</xpath>
 			<name>DankPyon_IronIngot</name>
 	</Operation>
 
