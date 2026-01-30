@@ -13,7 +13,7 @@
 		</modExtensions>
 		<label>Orc Tent (2x2)</label>
 		<tickerType>Normal</tickerType>
-		<description>tbd</description>
+		<description>A crude war tent of hide and wooden fittings, meant to shelter two occupants. It offers little comfort, but keeps the worst of wind, ash, and rain at bay between marches and raids.</description>
 		<graphicData>
 			<texPath>Things/Building/Tents/LOTR_OrcTent2x2</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>
@@ -101,7 +101,7 @@
 		</modExtensions>
 		<label>Orc Tent (3x3)</label>
 		<tickerType>Normal</tickerType>
-		<description>tbd</description>
+		<description>A crude war tent of hide and wooden fittings, meant to shelter two occupants. It offers little comfort, but keeps the worst of wind, ash, and rain at bay between marches and raids.</description>
 		<graphicData>
 			<texPath>Things/Building/Tents/LOTR_OrcTent3x3</texPath>
 			<graphicClass>Graphic_Multi</graphicClass>

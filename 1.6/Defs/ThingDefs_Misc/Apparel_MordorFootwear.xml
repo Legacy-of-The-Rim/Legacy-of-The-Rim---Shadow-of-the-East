@@ -13,12 +13,9 @@
 		<tradeability>Sellable</tradeability>
 		<generateCommonality>0.1</generateCommonality>
 		<stuffCategories>
-			<li>Metallic</li>
+			<li>Leathery</li>
 		</stuffCategories>
-		<costStuffCount>10</costStuffCount>
-		<costList>
-			<Leather_Heavy>20</Leather_Heavy>
-		</costList>
+		<costStuffCount>20</costStuffCount>
 		<statBases>
 			<MaxHitPoints>100</MaxHitPoints>
 			<WorkToMake>800</WorkToMake>

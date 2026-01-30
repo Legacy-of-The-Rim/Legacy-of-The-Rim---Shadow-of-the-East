@@ -73,7 +73,7 @@
 		<statBases>
 			<MaxHitPoints>120</MaxHitPoints>
 			<WorkToMake>8000</WorkToMake>
-			<Mass>1</Mass>
+			<Mass>5</Mass>
 			<StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
 			<StuffEffectMultiplierInsulation_Cold>0.8</StuffEffectMultiplierInsulation_Cold>
 			<StuffEffectMultiplierInsulation_Heat>0.2</StuffEffectMultiplierInsulation_Heat>
@@ -125,7 +125,7 @@
 		<statBases>
 			<WorkToMake>20000</WorkToMake>
 			<MaxHitPoints>200</MaxHitPoints>
-			<Mass>6</Mass>
+			<Mass>10</Mass>
 			<StuffEffectMultiplierArmor>0.5</StuffEffectMultiplierArmor>
 			<StuffEffectMultiplierInsulation_Cold>0</StuffEffectMultiplierInsulation_Cold>
 			<StuffEffectMultiplierInsulation_Heat>0</StuffEffectMultiplierInsulation_Heat>

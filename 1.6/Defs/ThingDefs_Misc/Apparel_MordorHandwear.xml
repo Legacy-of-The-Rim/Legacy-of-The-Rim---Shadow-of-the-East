@@ -12,12 +12,9 @@
 		<tradeability>Sellable</tradeability>
 		<generateCommonality>0.1</generateCommonality>
 		<stuffCategories>
-			<li>Metallic</li>
+			<li>Leathery</li>
 		</stuffCategories>
-		<costStuffCount>5</costStuffCount>
-		<costList>
-			<Leather_Light>10</Leather_Light>
-		</costList>
+		<costStuffCount>10</costStuffCount>
 		<statBases>
 			<MaxHitPoints>100</MaxHitPoints>
 			<WorkToMake>800</WorkToMake>
@@ -74,7 +71,7 @@
 		</stuffCategories>
 		<costStuffCount>10</costStuffCount>
 		<costList>
-			<Leather_Light>10</Leather_Light>
+			<Leather_Light>15</Leather_Light>
 		</costList>
 		<statBases>
 			<MaxHitPoints>105</MaxHitPoints>
@@ -128,9 +125,9 @@
 		<stuffCategories>
 			<li>Metallic</li>
 		</stuffCategories>
-		<costStuffCount>15</costStuffCount>
+		<costStuffCount>20</costStuffCount>
 		<costList>
-			<Leather_Light>10</Leather_Light>
+			<Leather_Light>15</Leather_Light>
 		</costList>
 		<statBases>
 			<MaxHitPoints>120</MaxHitPoints>
