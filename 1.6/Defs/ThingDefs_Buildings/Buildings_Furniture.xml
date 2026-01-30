@@ -487,7 +487,7 @@
 		</comps>
 	</ThingDef>
 
-	<ThingDef ParentName="LOTR_TableBase">
+	<ThingDef ParentName="LOTR_OrcArtableFurnitureBase">
 		<defName>LOTR_OrcEndTable</defName>
 		<label>orc end table</label>
 		<description>A block of wood nailed to another block of wood. Might hold a bone, a knife, or half a skull.</description>
@@ -509,6 +509,9 @@
 		<pathCost>30</pathCost>
 		<defaultPlacingRot>South</defaultPlacingRot>
 		<costStuffCount>30</costStuffCount>
+		<stuffCategories Inherit="False">
+			<li>Woody</li>
+		</stuffCategories>
 		<placeWorkers>
 			<li>PlaceWorker_ShowFacilitiesConnections</li>
 		</placeWorkers>

@@ -195,7 +195,7 @@
 		</placeWorkers>
 	</ThingDef>
 
-	<ThingDef ParentName="LOTR_1X3WorkbenchBase">
+	<ThingDef ParentName="LOTR_Orc1X3WorkbenchBase">
 		<defName>LOTR_OrcWorkbench</defName>
 		<label>orc workbench</label>
 		<description>A roughly hammered worktable, stained with grease and ash. Tools lie scattered across its warped surface, ready for butchery or craft.</description>
